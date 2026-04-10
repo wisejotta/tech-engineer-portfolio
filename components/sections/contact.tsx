@@ -119,7 +119,7 @@ export function Contact() {
         <AnimatedSection className="text-center mb-16">
           <div className="flex items-center justify-center gap-4 mb-4">
             <div className="h-px w-16 bg-border/50" />
-            <span className="text-primary font-mono text-sm">04</span>
+            <span className="text-primary font-mono text-sm">05</span>
             <div className="h-px w-16 bg-border/50" />
           </div>
           
