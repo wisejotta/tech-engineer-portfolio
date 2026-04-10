@@ -232,10 +232,10 @@ export function Capabilities() {
         <AnimatedSection delay={0.3}>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-16 pt-16 border-t border-border/30">
             {[
-              { icon: Code2, label: "Lines of Code", value: "500K+" },
-              { icon: Globe, label: "Projects Delivered", value: "30+" },
-              { icon: Cpu, label: "Systems Designed", value: "15+" },
-              { icon: GitBranch, label: "Open Source Contributions", value: "50+" },
+              { icon: Code2, label: "Lines Shipped", value: "2M+" },
+              { icon: Globe, label: "Users Impacted", value: "10M+" },
+              { icon: Cpu, label: "Systems Architected", value: "25+" },
+              { icon: GitBranch, label: "Engineers Mentored", value: "30+" },
             ].map((stat, index) => (
               <motion.div
                 key={stat.label}

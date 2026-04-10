@@ -15,22 +15,23 @@ const jetbrainsMono = JetBrains_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Developer Portfolio | Software Engineer & Creative Technologist',
-  description: 'Building digital experiences with modern technologies. Full-stack developer specializing in React, Next.js, Node.js, and cloud infrastructure.',
+  title: 'Jetro Da Costa | Staff Software Engineer',
+  description: 'Staff Software Engineer architecting enterprise-grade systems at scale. Expertise in distributed systems, platform engineering, and technical leadership.',
   generator: 'Next.js',
-  keywords: ['software engineer', 'web developer', 'react', 'next.js', 'typescript', 'full-stack'],
-  authors: [{ name: 'Developer' }],
+  keywords: ['Jetro Da Costa', 'staff engineer', 'software architect', 'distributed systems', 'platform engineering', 'technical leadership', 'Go', 'TypeScript', 'Kubernetes'],
+  authors: [{ name: 'Jetro Da Costa', url: 'https://dacosta.dev' }],
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    title: 'Developer Portfolio',
-    description: 'Building digital experiences with modern technologies.',
-    siteName: 'Developer Portfolio',
+    title: 'Jetro Da Costa | Staff Software Engineer',
+    description: 'Engineering solutions at scale. Staff Software Engineer specializing in distributed systems and platform architecture.',
+    siteName: 'Jetro Da Costa',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Developer Portfolio',
-    description: 'Building digital experiences with modern technologies.',
+    title: 'Jetro Da Costa | Staff Software Engineer',
+    description: 'Engineering solutions at scale. Staff Software Engineer specializing in distributed systems and platform architecture.',
+    creator: '@jetrodacosta',
   },
   icons: {
     icon: [

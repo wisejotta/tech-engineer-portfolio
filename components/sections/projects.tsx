@@ -6,37 +6,37 @@ import { AnimatedSection, StaggerContainer, StaggerItem } from "@/components/ui/
 
 const projects = [
   {
-    title: "Cloud Infrastructure Platform",
-    description: "A scalable infrastructure management platform built for enterprise teams. Features real-time monitoring, automated deployments, and cost optimization.",
+    title: "Enterprise Data Platform",
+    description: "Led the architecture of a unified data platform processing 50M+ daily events. Built real-time pipelines, automated ETL workflows, and self-service analytics dashboards serving 200+ internal teams.",
     image: "/placeholder-project-1.jpg",
-    tags: ["Next.js", "TypeScript", "PostgreSQL", "AWS"],
+    tags: ["Python", "Apache Kafka", "Snowflake", "dbt", "AWS"],
     link: "#",
     github: "#",
     featured: true,
   },
   {
-    title: "AI-Powered Analytics Dashboard",
-    description: "Real-time analytics dashboard with machine learning insights. Processes millions of events daily with sub-second query response times.",
+    title: "Financial Services API Gateway",
+    description: "Designed and implemented a high-throughput API gateway handling $2B+ in annual transaction volume. Features sub-50ms latency, comprehensive audit logging, and PCI-DSS compliance.",
     image: "/placeholder-project-2.jpg",
-    tags: ["React", "Python", "TensorFlow", "Redis"],
+    tags: ["Go", "gRPC", "Redis", "PostgreSQL", "Kubernetes"],
     link: "#",
     github: "#",
     featured: true,
   },
   {
-    title: "Secure Authentication System",
-    description: "Enterprise-grade authentication with SSO, MFA, and role-based access control. Handles 100k+ daily active users with 99.99% uptime.",
+    title: "Real-Time Collaboration Suite",
+    description: "Full-stack collaboration platform with operational transforms, presence indicators, and conflict-free replicated data types. Powers 50K+ concurrent users with 99.99% uptime.",
     image: "/placeholder-project-3.jpg",
-    tags: ["Node.js", "JWT", "OAuth2", "MongoDB"],
+    tags: ["TypeScript", "WebSockets", "CRDTs", "React", "Node.js"],
     link: "#",
     github: "#",
     featured: false,
   },
   {
-    title: "E-Commerce Platform",
-    description: "High-performance e-commerce solution with real-time inventory, payment processing, and recommendation engine.",
+    title: "ML Model Serving Infrastructure",
+    description: "Production ML infrastructure supporting model versioning, A/B testing, and auto-scaling. Reduced model deployment time from weeks to hours with automated CI/CD pipelines.",
     image: "/placeholder-project-4.jpg",
-    tags: ["Next.js", "Stripe", "Prisma", "Vercel"],
+    tags: ["Python", "FastAPI", "Docker", "MLflow", "Terraform"],
     link: "#",
     github: "#",
     featured: false,
@@ -175,10 +175,10 @@ export function Projects() {
             <span className="text-primary font-mono text-sm">01</span>
             <div className="h-px flex-1 bg-border/50" />
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold mb-4">Featured Projects</h2>
+          <h2 className="text-4xl md:text-5xl font-bold mb-4">Featured Work</h2>
           <p className="text-muted-foreground text-lg max-w-2xl mb-16">
-            A selection of projects that showcase my approach to building robust, 
-            scalable systems with attention to user experience.
+            Enterprise systems I&apos;ve architected and led. Each project represents complex 
+            technical challenges solved with scalable, maintainable solutions.
           </p>
         </AnimatedSection>
         

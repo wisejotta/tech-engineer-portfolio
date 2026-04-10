@@ -5,7 +5,7 @@ import { ArrowDown, Github, Linkedin, Mail } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
 const techStack = [
-  "React", "Next.js", "TypeScript", "Node.js", "PostgreSQL", "Tailwind CSS"
+  "React", "Next.js", "TypeScript", "Node.js", "PostgreSQL", "AWS", "Python", "GraphQL"
 ]
 
 export function Hero() {
@@ -44,15 +44,20 @@ export function Hero() {
       
       {/* Content */}
       <div className="relative z-10 max-w-5xl mx-auto px-6 text-center">
-        {/* Overline */}
-        <motion.p
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.6, delay: 0.2 }}
-          className="text-muted-foreground font-mono text-sm tracking-wider uppercase mb-6"
+        {/* Name badge */}
+        <motion.div
+          initial={{ opacity: 0, scale: 0.9 }}
+          animate={{ opacity: 1, scale: 1 }}
+          transition={{ duration: 0.5, delay: 0.1 }}
+          className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 mb-8"
         >
-          Software Engineer & Creative Technologist
-        </motion.p>
+          <span className="relative flex h-2 w-2">
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
+            <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-400" />
+          </span>
+          <span className="text-sm font-medium text-foreground">Jetro Da Costa</span>
+          <span className="text-muted-foreground text-sm">Software Engineer</span>
+        </motion.div>
         
         {/* Main headline - animated word by word */}
         <div className="overflow-hidden mb-6">
@@ -62,7 +67,7 @@ export function Hero() {
             animate={{ opacity: 1 }}
             transition={{ duration: 0.5 }}
           >
-            {["Building", "digital", "experiences"].map((word, index) => (
+            {["Engineering", "solutions", "at", "scale"].map((word, index) => (
               <motion.span
                 key={word}
                 className={`inline-block mr-4 ${index === 1 ? "text-primary text-glow" : ""}`}
@@ -87,8 +92,9 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 1 }}
           className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-8 leading-relaxed"
         >
-          I architect and build robust systems that blend thoughtful engineering 
-          with polished user experiences. Focused on performance, security, and scalability.
+          I architect enterprise-grade systems that power millions of users. From distributed 
+          backends to pixel-perfect interfaces, I transform complex challenges into elegant, 
+          scalable solutions.
         </motion.p>
         
         {/* Tech stack chips */}
@@ -155,14 +161,16 @@ export function Hero() {
           className="flex items-center justify-center gap-4"
         >
           {[
-            { icon: Github, href: "#", label: "GitHub" },
-            { icon: Linkedin, href: "#", label: "LinkedIn" },
+            { icon: Github, href: "https://github.com/jetrodacosta", label: "GitHub" },
+            { icon: Linkedin, href: "https://linkedin.com/in/jetrodacosta", label: "LinkedIn" },
             { icon: Mail, href: "#contact", label: "Email" },
           ].map(({ icon: Icon, href, label }) => (
             <motion.a
               key={label}
               href={href}
               aria-label={label}
+              target={href.startsWith("http") ? "_blank" : undefined}
+              rel={href.startsWith("http") ? "noopener noreferrer" : undefined}
               className="p-3 rounded-full bg-secondary/30 text-muted-foreground hover:text-primary hover:bg-primary/10 transition-colors"
               whileHover={{ scale: 1.1, y: -2 }}
               whileTap={{ scale: 0.95 }}

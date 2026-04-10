@@ -37,7 +37,7 @@ export function Navigation() {
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.95 }}
         >
-          <span className="text-foreground">dev</span>
+          <span className="text-foreground">JDC</span>
           <span className="text-primary">.</span>
         </motion.a>
         

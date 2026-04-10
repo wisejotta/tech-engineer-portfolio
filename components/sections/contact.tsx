@@ -10,29 +10,29 @@ const contactLinks = [
   {
     icon: Mail,
     label: "Email",
-    value: "hello@example.com",
-    href: "mailto:hello@example.com",
+    value: "jetro@dacosta.dev",
+    href: "mailto:jetro@dacosta.dev",
     copyable: true,
   },
   {
     icon: Github,
     label: "GitHub",
-    value: "@username",
-    href: "https://github.com",
+    value: "@jetrodacosta",
+    href: "https://github.com/jetrodacosta",
     copyable: false,
   },
   {
     icon: Linkedin,
     label: "LinkedIn",
-    value: "/in/username",
-    href: "https://linkedin.com",
+    value: "/in/jetrodacosta",
+    href: "https://linkedin.com/in/jetrodacosta",
     copyable: false,
   },
   {
     icon: Twitter,
-    label: "Twitter",
-    value: "@username",
-    href: "https://twitter.com",
+    label: "Twitter / X",
+    value: "@jetrodacosta",
+    href: "https://x.com/jetrodacosta",
     copyable: false,
   },
 ]
@@ -124,7 +124,7 @@ export function Contact() {
           </div>
           
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
-            {"Let's Build".split("").map((char, i) => (
+            {"Let's Work".split("").map((char, i) => (
               <motion.span
                 key={i}
                 initial={{ opacity: 0, y: 20 }}
@@ -138,7 +138,7 @@ export function Contact() {
             ))}
             <br />
             <span className="text-primary text-glow">
-              {"Something Great".split("").map((char, i) => (
+              {"Together".split("").map((char, i) => (
                 <motion.span
                   key={i}
                   initial={{ opacity: 0, y: 20 }}
@@ -159,8 +159,8 @@ export function Contact() {
             viewport={{ once: true }}
             className="text-lg text-muted-foreground max-w-xl mx-auto mb-8 leading-relaxed"
           >
-            Currently available for new opportunities. Whether you have a project 
-            in mind or just want to connect, I&apos;d love to hear from you.
+            Open to staff-level engineering roles, technical advisory, and high-impact 
+            consulting engagements. Let&apos;s discuss how I can help scale your engineering organization.
           </motion.p>
           
           <motion.div
@@ -174,9 +174,9 @@ export function Contact() {
               className="group relative overflow-hidden bg-primary text-primary-foreground hover:bg-primary/90 glow px-8"
               asChild
             >
-              <a href="mailto:hello@example.com">
+              <a href="mailto:jetro@dacosta.dev">
                 <Mail className="w-5 h-5 mr-2" />
-                <span className="relative z-10">Get in Touch</span>
+                <span className="relative z-10">Start a Conversation</span>
               </a>
             </Button>
           </motion.div>
@@ -198,10 +198,10 @@ export function Contact() {
           className="mt-24 pt-8 border-t border-border/30 text-center"
         >
           <p className="text-sm text-muted-foreground">
-            Designed and built with care.
+            Designed and engineered by Jetro Da Costa
           </p>
           <p className="text-xs text-muted-foreground/60 mt-2">
-            {new Date().getFullYear()} - All rights reserved
+            {new Date().getFullYear()} Jetro Da Costa. All rights reserved.
           </p>
         </motion.footer>
       </div>
