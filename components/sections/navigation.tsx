@@ -7,6 +7,7 @@ import { cn } from "@/lib/utils"
 const navItems = [
   { label: "Projects", href: "#projects" },
   { label: "Capabilities", href: "#capabilities" },
+  { label: "Education", href: "#education" },
   { label: "Experience", href: "#experience" },
   { label: "Contact", href: "#contact" },
 ]

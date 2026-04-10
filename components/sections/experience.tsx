@@ -4,65 +4,7 @@ import { motion, useScroll, useTransform } from "framer-motion"
 import { useRef } from "react"
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/components/ui/animated-section"
 import { Briefcase, Calendar, MapPin, ExternalLink } from "lucide-react"
-
-const experiences = [
-  {
-    role: "Founder & Lead Developer",
-    company: "Audazes Security",
-    location: "South Africa / Remote",
-    period: "2023 - Present",
-    description: "Founded and built a comprehensive security operations and asset management platform. Leading full product development from architecture to deployment, serving enterprise security clients.",
-    achievements: [
-      "Architected real-time security monitoring with WebSocket-based alerts",
-      "Built GPS-integrated asset tracking serving multiple client sites",
-      "Implemented role-based access control and audit logging for compliance",
-    ],
-    technologies: ["React", "Node.js", "PostgreSQL", "WebSockets", "AWS"],
-    link: "https://audazes.vip",
-  },
-  {
-    role: "Technical Lead",
-    company: "GoodMove Transport",
-    location: "Cape Town, South Africa",
-    period: "2022 - Present",
-    description: "Designed and developed a transport logistics platform serving companies, churches, and event organizers. End-to-end ownership from booking system to fleet management.",
-    achievements: [
-      "Built automated booking and dispatch system processing 100s of monthly requests",
-      "Integrated Google Maps API for route optimization and real-time tracking",
-      "Implemented payment processing with Stripe for seamless transactions",
-    ],
-    technologies: ["Next.js", "TypeScript", "PostgreSQL", "Google Maps API", "Stripe"],
-    link: "https://goodmove.co.za",
-  },
-  {
-    role: "Full Stack Developer",
-    company: "ABC Academy",
-    location: "South Africa",
-    period: "2021 - Present",
-    description: "Built a learning management system focused on digital IT skill development. Created interactive course delivery, progress tracking, and certification workflows.",
-    achievements: [
-      "Developed video streaming infrastructure for course content delivery",
-      "Built gamified progress system with achievements and certifications",
-      "Created admin dashboard for content management and student analytics",
-    ],
-    technologies: ["React", "Node.js", "MongoDB", "Video Streaming", "REST API"],
-    link: "https://abc-academy.co.za",
-  },
-  {
-    role: "Freelance WordPress Developer",
-    company: "Fiverr",
-    location: "Remote / Global",
-    period: "2019 - Present",
-    description: "Established freelance practice delivering custom WordPress solutions for international clients. Specializing in business websites, e-commerce, and performance optimization.",
-    achievements: [
-      "Delivered 50+ projects with 5-star client satisfaction rating",
-      "Built e-commerce stores generating significant monthly revenue for clients",
-      "Optimized sites achieving 90+ Google PageSpeed scores",
-    ],
-    technologies: ["WordPress", "PHP", "WooCommerce", "Elementor", "SEO"],
-    link: "https://fiverr.com/jetrodacosta",
-  },
-]
+import type { ExperienceItem } from "@/lib/portfolio-types"
 
 const principles = [
   {
@@ -87,7 +29,7 @@ const principles = [
   },
 ]
 
-function ExperienceCard({ experience, index }: { experience: typeof experiences[0]; index: number }) {
+function ExperienceCard({ experience, index }: { experience: ExperienceItem; index: number }) {
   return (
     <StaggerItem>
       <motion.article
@@ -200,13 +142,13 @@ function PrincipleCard({ principle, index }: { principle: typeof principles[0]; 
   )
 }
 
-export function Experience() {
+export function Experience({ experiences }: { experiences: ExperienceItem[] }) {
   return (
     <section id="experience" className="py-32 px-6">
       <div className="max-w-6xl mx-auto">
         <AnimatedSection>
           <div className="flex items-center gap-4 mb-4">
-            <span className="text-primary font-mono text-sm">03</span>
+            <span className="text-primary font-mono text-sm">04</span>
             <div className="h-px flex-1 bg-border/50" />
           </div>
           <h2 className="text-4xl md:text-5xl font-bold mb-4">Experience & Process</h2>

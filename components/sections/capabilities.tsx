@@ -15,84 +15,20 @@ import {
   Lock,
   GitBranch
 } from "lucide-react"
+import type { Capability } from "@/lib/portfolio-types"
 
-const capabilities = [
-  {
-    id: "frontend",
-    icon: Layers,
-    title: "Frontend Systems",
-    description: "Building responsive, performant user interfaces with modern frameworks and state management patterns.",
-    technologies: [
-      { name: "React", level: 95 },
-      { name: "Next.js", level: 90 },
-      { name: "TypeScript", level: 92 },
-      { name: "Tailwind CSS", level: 95 },
-      { name: "Framer Motion", level: 85 },
-      { name: "React Query", level: 88 },
-    ],
-    color: "var(--primary)",
-  },
-  {
-    id: "backend",
-    icon: Server,
-    title: "Backend Logic",
-    description: "Architecting scalable APIs and services with robust error handling and performance optimization.",
-    technologies: [
-      { name: "Node.js", level: 92 },
-      { name: "Express", level: 88 },
-      { name: "REST APIs", level: 95 },
-      { name: "PHP/WordPress", level: 90 },
-      { name: "Python", level: 75 },
-      { name: "GraphQL", level: 78 },
-    ],
-    color: "var(--accent)",
-  },
-  {
-    id: "data",
-    icon: Database,
-    title: "Data & Persistence",
-    description: "Designing efficient data models and implementing reliable storage solutions at scale.",
-    technologies: [
-      { name: "PostgreSQL", level: 92 },
-      { name: "MongoDB", level: 85 },
-      { name: "Redis", level: 80 },
-      { name: "Prisma", level: 88 },
-      { name: "Supabase", level: 85 },
-      { name: "Elasticsearch", level: 70 },
-    ],
-    color: "var(--chart-3)",
-  },
-  {
-    id: "security",
-    icon: Shield,
-    title: "Security & Auth",
-    description: "Implementing secure authentication, authorization, and data protection patterns.",
-    technologies: [
-      { name: "OAuth 2.0", level: 90 },
-      { name: "JWT", level: 92 },
-      { name: "RBAC", level: 88 },
-      { name: "Encryption", level: 85 },
-      { name: "SSO/SAML", level: 75 },
-      { name: "Penetration Testing", level: 70 },
-    ],
-    color: "var(--chart-4)",
-  },
-  {
-    id: "devops",
-    icon: Rocket,
-    title: "Tooling & Delivery",
-    description: "Streamlining development workflows with CI/CD, containerization, and cloud infrastructure.",
-    technologies: [
-      { name: "Docker", level: 85 },
-      { name: "AWS", level: 80 },
-      { name: "Vercel", level: 95 },
-      { name: "GitHub Actions", level: 88 },
-      { name: "Terraform", level: 65 },
-      { name: "Kubernetes", level: 60 },
-    ],
-    color: "var(--chart-5)",
-  },
-]
+const iconMap = {
+  frontend: Layers,
+  backend: Server,
+  data: Database,
+  security: Shield,
+  devops: Rocket,
+  code: Code2,
+  platform: Globe,
+  compute: Cpu,
+  auth: Lock,
+  delivery: GitBranch,
+} as const
 
 function SkillBar({ name, level, delay }: { name: string; level: number; delay: number }) {
   return (
@@ -119,8 +55,9 @@ function SkillBar({ name, level, delay }: { name: string; level: number; delay: 
   )
 }
 
-export function Capabilities() {
+export function Capabilities({ capabilities }: { capabilities: Capability[] }) {
   const [activeCapability, setActiveCapability] = useState(capabilities[0])
+  const ActiveIcon = iconMap[activeCapability.id as keyof typeof iconMap] || Layers
   
   return (
     <section id="capabilities" className="py-32 px-6 relative overflow-hidden">
@@ -144,7 +81,7 @@ export function Capabilities() {
           {/* Capability tabs */}
           <StaggerContainer className="lg:col-span-2 space-y-2" staggerDelay={0.1}>
             {capabilities.map((capability) => {
-              const Icon = capability.icon
+              const Icon = iconMap[capability.id as keyof typeof iconMap] || Layers
               const isActive = activeCapability.id === capability.id
               
               return (
@@ -201,7 +138,7 @@ export function Capabilities() {
                     className="p-3 rounded-xl"
                     style={{ background: `color-mix(in oklch, ${activeCapability.color} 20%, transparent)` }}
                   >
-                    <activeCapability.icon 
+                    <ActiveIcon
                       className="w-6 h-6" 
                       style={{ color: activeCapability.color }}
                     />
