@@ -25,6 +25,8 @@ export async function GET(req: NextRequest) {
   if (!isAuthorized(req)) return NextResponse.json({ error: "Unauthorized" }, { status: 401 })
   const content = await getPortfolioContent()
   logApiEvent("info", "admin_content_read", { ip })
+  if (!isAuthorized(req)) return NextResponse.json({ error: "Unauthorized" }, { status: 401 })
+  const content = await getPortfolioContent()
   return NextResponse.json(content)
 }
 

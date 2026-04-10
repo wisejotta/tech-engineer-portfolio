@@ -6,6 +6,33 @@ import { GraduationCap, BookOpen, Calendar } from "lucide-react"
 import type { EducationItem } from "@/lib/portfolio-types"
 
 export function Education({ education }: { education: EducationItem[] }) {
+
+const education = [
+  {
+    degree: "Diploma in Information Technology",
+    major: "Software Engineering",
+    university: "Cape Peninsula University of Technology",
+    period: "2018 - 2020",
+    highlights: [
+      "Built full-stack coursework projects with relational databases and REST APIs",
+      "Focused on software architecture, OOP, and systems analysis",
+      "Collaborated in agile team projects with version control best practices",
+    ],
+  },
+  {
+    degree: "Professional Certification Track",
+    major: "Cloud & Modern Web Development",
+    university: "AWS Training / Online Professional Programs",
+    period: "2021 - Present",
+    highlights: [
+      "Advanced practical coursework in cloud deployment and scalability",
+      "Continuous learning in security-first engineering practices",
+      "Hands-on specialization in modern TypeScript and backend service design",
+    ],
+  },
+]
+
+export function Education() {
   return (
     <section id="education" className="py-32 px-6">
       <div className="max-w-6xl mx-auto">

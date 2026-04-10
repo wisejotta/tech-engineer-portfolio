@@ -9,8 +9,6 @@
         "Node.js",
         "PostgreSQL",
         "WebSockets",
-        "AWS"
-      ],
       "link": "https://audazes.vip",
       "github": null,
       "featured": true,
@@ -18,17 +16,17 @@
       "isPublished": true,
       "createdAt": "2026-04-10T19:47:22Z",
       "updatedAt": "2026-04-10T19:47:22Z"
+      "tags": ["React", "Node.js", "PostgreSQL", "WebSockets", "AWS"],
+      "featured": true
     },
     {
       "title": "GoodMove Transport Platform",
       "description": "Comprehensive transport logistics solution serving companies, churches, and event organizers across South Africa. Features fleet management, real-time booking system, route optimization, and automated dispatch. Processes hundreds of bookings monthly.",
       "image": "/projects/goodmove-screenshot.jpg",
-      "tags": [
-        "Next.js",
-        "TypeScript",
-        "PostgreSQL",
-        "Google Maps API",
-        "Stripe"
+      "tags": ["Next.js", "TypeScript", "PostgreSQL", "Google Maps API", "Stripe"],
+      "link": "https://goodmove.co.za",
+      "github": null,
+      "featured": true
       ],
       "link": "https://goodmove.co.za",
       "github": null,
@@ -112,6 +110,9 @@
       "isPublished": true,
       "createdAt": "2026-04-10T19:47:22Z",
       "updatedAt": "2026-04-10T19:47:22Z"
+      "achievements": ["Architected real-time security monitoring with WebSocket-based alerts", "Built GPS-integrated asset tracking serving multiple client sites"],
+      "technologies": ["React", "Node.js", "PostgreSQL", "WebSockets", "AWS"],
+      "link": "https://audazes.vip"
     }
   ],
   "education": [
@@ -128,6 +129,7 @@
       "isPublished": true,
       "createdAt": "2026-04-10T19:47:22Z",
       "updatedAt": "2026-04-10T19:47:22Z"
+      "highlights": ["Built full-stack coursework projects with relational databases and REST APIs", "Focused on software architecture, OOP, and systems analysis"]
     }
   ],
   "contactLinks": [
@@ -140,6 +142,7 @@
       "isPublished": true,
       "createdAt": "2026-04-10T19:47:22Z",
       "updatedAt": "2026-04-10T19:47:22Z"
+      "copyable": true
     },
     {
       "label": "GitHub",
@@ -150,6 +153,10 @@
       "isPublished": true,
       "createdAt": "2026-04-10T19:47:22Z",
       "updatedAt": "2026-04-10T19:47:22Z"
+    }
+  ]
+}
+      "copyable": false
     }
   ]
 }
