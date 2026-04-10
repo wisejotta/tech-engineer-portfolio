@@ -4,9 +4,19 @@
       "title": "Audazes Security Platform",
       "description": "End-to-end security operations and asset management platform for enterprise clients. Built real-time monitoring dashboards, incident response workflows, and asset tracking with GPS integration. Handles 24/7 security operations across multiple client sites.",
       "image": "/projects/audazes-screenshot.jpg",
-      "tags": ["React", "Node.js", "PostgreSQL", "WebSockets", "AWS"],
+      "tags": [
+        "React",
+        "Node.js",
+        "PostgreSQL",
+        "WebSockets",
       "link": "https://audazes.vip",
       "github": null,
+      "featured": true,
+      "sortOrder": 0,
+      "isPublished": true,
+      "createdAt": "2026-04-10T19:47:22Z",
+      "updatedAt": "2026-04-10T19:47:22Z"
+      "tags": ["React", "Node.js", "PostgreSQL", "WebSockets", "AWS"],
       "featured": true
     },
     {
@@ -17,6 +27,14 @@
       "link": "https://goodmove.co.za",
       "github": null,
       "featured": true
+      ],
+      "link": "https://goodmove.co.za",
+      "github": null,
+      "featured": true,
+      "sortOrder": 1,
+      "isPublished": true,
+      "createdAt": "2026-04-10T19:47:22Z",
+      "updatedAt": "2026-04-10T19:47:22Z"
     }
   ],
   "capabilities": [
@@ -25,14 +43,48 @@
       "title": "Frontend Systems",
       "description": "Building responsive, performant user interfaces with modern frameworks and state management patterns.",
       "color": "var(--primary)",
-      "technologies": [{ "name": "React", "level": 95 }, { "name": "Next.js", "level": 90 }, { "name": "TypeScript", "level": 92 }]
+      "technologies": [
+        {
+          "name": "React",
+          "level": 95
+        },
+        {
+          "name": "Next.js",
+          "level": 90
+        },
+        {
+          "name": "TypeScript",
+          "level": 92
+        }
+      ],
+      "sortOrder": 0,
+      "isPublished": true,
+      "createdAt": "2026-04-10T19:47:22Z",
+      "updatedAt": "2026-04-10T19:47:22Z"
     },
     {
       "id": "backend",
       "title": "Backend Logic",
       "description": "Architecting scalable APIs and services with robust error handling and performance optimization.",
       "color": "var(--accent)",
-      "technologies": [{ "name": "Node.js", "level": 92 }, { "name": "Express", "level": 88 }, { "name": "REST APIs", "level": 95 }]
+      "technologies": [
+        {
+          "name": "Node.js",
+          "level": 92
+        },
+        {
+          "name": "Express",
+          "level": 88
+        },
+        {
+          "name": "REST APIs",
+          "level": 95
+        }
+      ],
+      "sortOrder": 1,
+      "isPublished": true,
+      "createdAt": "2026-04-10T19:47:22Z",
+      "updatedAt": "2026-04-10T19:47:22Z"
     }
   ],
   "experiences": [
@@ -42,6 +94,22 @@
       "location": "South Africa / Remote",
       "period": "2023 - Present",
       "description": "Founded and built a comprehensive security operations and asset management platform.",
+      "achievements": [
+        "Architected real-time security monitoring with WebSocket-based alerts",
+        "Built GPS-integrated asset tracking serving multiple client sites"
+      ],
+      "technologies": [
+        "React",
+        "Node.js",
+        "PostgreSQL",
+        "WebSockets",
+        "AWS"
+      ],
+      "link": "https://audazes.vip",
+      "sortOrder": 0,
+      "isPublished": true,
+      "createdAt": "2026-04-10T19:47:22Z",
+      "updatedAt": "2026-04-10T19:47:22Z"
       "achievements": ["Architected real-time security monitoring with WebSocket-based alerts", "Built GPS-integrated asset tracking serving multiple client sites"],
       "technologies": ["React", "Node.js", "PostgreSQL", "WebSockets", "AWS"],
       "link": "https://audazes.vip"
@@ -53,6 +121,14 @@
       "major": "Software Engineering",
       "university": "Cape Peninsula University of Technology",
       "period": "2018 - 2020",
+      "highlights": [
+        "Built full-stack coursework projects with relational databases and REST APIs",
+        "Focused on software architecture, OOP, and systems analysis"
+      ],
+      "sortOrder": 0,
+      "isPublished": true,
+      "createdAt": "2026-04-10T19:47:22Z",
+      "updatedAt": "2026-04-10T19:47:22Z"
       "highlights": ["Built full-stack coursework projects with relational databases and REST APIs", "Focused on software architecture, OOP, and systems analysis"]
     }
   ],
@@ -61,12 +137,25 @@
       "label": "Email",
       "value": "jetro@dacosta.dev",
       "href": "mailto:jetro@dacosta.dev",
+      "copyable": true,
+      "sortOrder": 0,
+      "isPublished": true,
+      "createdAt": "2026-04-10T19:47:22Z",
+      "updatedAt": "2026-04-10T19:47:22Z"
       "copyable": true
     },
     {
       "label": "GitHub",
       "value": "@jetrodacosta",
       "href": "https://github.com/jetrodacosta",
+      "copyable": false,
+      "sortOrder": 1,
+      "isPublished": true,
+      "createdAt": "2026-04-10T19:47:22Z",
+      "updatedAt": "2026-04-10T19:47:22Z"
+    }
+  ]
+}
       "copyable": false
     }
   ]

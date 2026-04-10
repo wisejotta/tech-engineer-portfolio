@@ -7,6 +7,8 @@ import { Experience } from "@/components/sections/experience"
 import { Contact } from "@/components/sections/contact"
 import { getPortfolioContent } from "@/lib/portfolio-content-service"
 
+export const revalidate = 300
+
 export default async function Home() {
   const content = await getPortfolioContent()
 
