@@ -170,7 +170,7 @@ export function Experience({ experiences }: { experiences: ExperienceItem[] }) {
             
             <StaggerContainer staggerDelay={0.2}>
               {experiences.map((experience, index) => (
-                <ExperienceCard key={experience.company} experience={experience} index={index} />
+                <ExperienceCard key={`${experience.company}-${experience.role}-${index}`} experience={experience} index={index} />
               ))}
             </StaggerContainer>
           </div>
