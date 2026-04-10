@@ -74,6 +74,18 @@ export const defaultPortfolioContent: PortfolioContent = {
       highlights: [
         "Built full-stack coursework projects with relational databases and REST APIs",
         "Focused on software architecture, OOP, and systems analysis",
+        "Collaborated in agile team projects with version control best practices",
+      ],
+    },
+    {
+      degree: "Professional Certification Track",
+      major: "Cloud & Modern Web Development",
+      university: "AWS Training / Online Professional Programs",
+      period: "2021 - Present",
+      highlights: [
+        "Advanced practical coursework in cloud deployment and scalability",
+        "Continuous learning in security-first engineering practices",
+        "Hands-on specialization in modern TypeScript and backend service design",
       ],
     },
   ],
