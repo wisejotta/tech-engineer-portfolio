@@ -206,7 +206,7 @@ export function Experience() {
       <div className="max-w-6xl mx-auto">
         <AnimatedSection>
           <div className="flex items-center gap-4 mb-4">
-            <span className="text-primary font-mono text-sm">03</span>
+            <span className="text-primary font-mono text-sm">04</span>
             <div className="h-px flex-1 bg-border/50" />
           </div>
           <h2 className="text-4xl md:text-5xl font-bold mb-4">Experience & Process</h2>
