@@ -3,55 +3,7 @@
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion"
 import { ArrowUpRight, Github } from "lucide-react"
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/components/ui/animated-section"
-
-const projects = [
-  {
-    title: "Audazes Security Platform",
-    description: "End-to-end security operations and asset management platform for enterprise clients. Built real-time monitoring dashboards, incident response workflows, and asset tracking with GPS integration. Handles 24/7 security operations across multiple client sites.",
-    image: "/projects/audazes-screenshot.jpg",
-    tags: ["React", "Node.js", "PostgreSQL", "WebSockets", "AWS"],
-    link: "https://audazes.vip",
-    github: null,
-    featured: true,
-  },
-  {
-    title: "GoodMove Transport Platform",
-    description: "Comprehensive transport logistics solution serving companies, churches, and event organizers across South Africa. Features fleet management, real-time booking system, route optimization, and automated dispatch. Processes hundreds of bookings monthly.",
-    image: "/projects/goodmove-screenshot.jpg",
-    tags: ["Next.js", "TypeScript", "PostgreSQL", "Google Maps API", "Stripe"],
-    link: "https://goodmove.co.za",
-    github: null,
-    featured: true,
-  },
-  {
-    title: "ABC Academy LMS",
-    description: "Digital learning management system focused on IT skill development. Built interactive course delivery, progress tracking, certification system, and admin dashboards. Empowers learners with structured pathways from beginner to advanced IT competencies.",
-    image: "/projects/abc-academy-screenshot.jpg",
-    tags: ["React", "Node.js", "MongoDB", "Video Streaming", "REST API"],
-    link: "https://abc-academy.co.za",
-    github: null,
-    featured: false,
-  },
-  {
-    title: "Fiverr WordPress Portfolio",
-    description: "Established freelance practice delivering 50+ custom WordPress solutions for international clients. Specializing in business websites, e-commerce stores, and landing pages with focus on performance optimization, SEO, and conversion-driven design.",
-    image: "/projects/fiverr-wordpress-screenshot.jpg",
-    tags: ["WordPress", "PHP", "WooCommerce", "Elementor", "SEO"],
-    link: "https://fiverr.com/jetrodacosta",
-    github: null,
-    featured: false,
-  },
-]
-
-type Project = {
-  title: string
-  description: string
-  image: string
-  tags: string[]
-  link: string
-  github: string | null
-  featured: boolean
-}
+import type { Project } from "@/lib/portfolio-types"
 
 function ProjectCard({ project, index }: { project: Project; index: number }) {
   const x = useMotionValue(0)
@@ -185,7 +137,7 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
   )
 }
 
-export function Projects() {
+export function Projects({ projects }: { projects: Project[] }) {
   return (
     <section id="projects" className="py-32 px-6">
       <div className="max-w-6xl mx-auto">

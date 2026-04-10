@@ -5,40 +5,18 @@ import { AnimatedSection, StaggerContainer, StaggerItem } from "@/components/ui/
 import { Button } from "@/components/ui/button"
 import { Mail, Github, Linkedin, Twitter, ArrowUpRight, Copy, Check } from "lucide-react"
 import { useState } from "react"
+import type { ContactLink } from "@/lib/portfolio-types"
 
-const contactLinks = [
-  {
-    icon: Mail,
-    label: "Email",
-    value: "jetro@dacosta.dev",
-    href: "mailto:jetro@dacosta.dev",
-    copyable: true,
-  },
-  {
-    icon: Github,
-    label: "GitHub",
-    value: "@jetrodacosta",
-    href: "https://github.com/jetrodacosta",
-    copyable: false,
-  },
-  {
-    icon: Linkedin,
-    label: "LinkedIn",
-    value: "/in/jetrodacosta",
-    href: "https://linkedin.com/in/jetrodacosta",
-    copyable: false,
-  },
-  {
-    icon: Twitter,
-    label: "Twitter / X",
-    value: "@jetrodacosta",
-    href: "https://x.com/jetrodacosta",
-    copyable: false,
-  },
-]
+const iconMap = {
+  email: Mail,
+  github: Github,
+  linkedin: Linkedin,
+  "twitter / x": Twitter,
+} as const
 
-function ContactCard({ contact, index }: { contact: typeof contactLinks[0]; index: number }) {
+function ContactCard({ contact, index }: { contact: ContactLink; index: number }) {
   const [copied, setCopied] = useState(false)
+  const Icon = iconMap[contact.label.toLowerCase() as keyof typeof iconMap] || Mail
   
   const handleCopy = async () => {
     if (contact.copyable) {
@@ -67,7 +45,7 @@ function ContactCard({ contact, index }: { contact: typeof contactLinks[0]; inde
         <div className="relative flex items-start justify-between">
           <div className="flex items-center gap-4">
             <div className="p-3 rounded-lg bg-primary/10 text-primary group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
-              <contact.icon className="w-5 h-5" />
+              <Icon className="w-5 h-5" />
             </div>
             <div>
               <p className="text-sm text-muted-foreground">{contact.label}</p>
@@ -109,7 +87,7 @@ function ContactCard({ contact, index }: { contact: typeof contactLinks[0]; inde
   )
 }
 
-export function Contact() {
+export function Contact({ contactLinks }: { contactLinks: ContactLink[] }) {
   return (
     <section id="contact" className="py-32 px-6 relative overflow-hidden">
       {/* Subtle background gradient */}

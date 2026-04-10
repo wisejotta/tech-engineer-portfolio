@@ -3,6 +3,9 @@
 import { motion } from "framer-motion"
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/components/ui/animated-section"
 import { GraduationCap, BookOpen, Calendar } from "lucide-react"
+import type { EducationItem } from "@/lib/portfolio-types"
+
+export function Education({ education }: { education: EducationItem[] }) {
 
 const education = [
   {
