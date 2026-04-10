@@ -2,10 +2,16 @@ import { Navigation } from "@/components/sections/navigation"
 import { Hero } from "@/components/sections/hero"
 import { Projects } from "@/components/sections/projects"
 import { Capabilities } from "@/components/sections/capabilities"
+import { Education } from "@/components/sections/education"
 import { Experience } from "@/components/sections/experience"
 import { Contact } from "@/components/sections/contact"
+import { getPortfolioContent } from "@/lib/portfolio-content-service"
 
-export default function Home() {
+export const revalidate = 300
+
+export default async function Home() {
+  const content = await getPortfolioContent()
+
   return (
     <main className="relative min-h-screen overflow-hidden noise">
       {/* Global background elements */}
@@ -17,10 +23,11 @@ export default function Home() {
       
       {/* Page sections */}
       <Hero />
-      <Projects />
-      <Capabilities />
-      <Experience />
-      <Contact />
+      <Projects projects={content.projects} />
+      <Capabilities capabilities={content.capabilities} />
+      <Education education={content.education} />
+      <Experience experiences={content.experiences} />
+      <Contact contactLinks={content.contactLinks} />
     </main>
   )
 }
