@@ -35,6 +35,18 @@ export type EducationItem = {
   highlights: string[]
 }
 
+export type Certification = {
+  name: string
+  issuer: string
+  date: string
+  credentialUrl: string
+}
+
+export type SkillBadge = {
+  name: string
+  color: string
+}
+
 export type ContactLink = {
   label: string
   value: string
