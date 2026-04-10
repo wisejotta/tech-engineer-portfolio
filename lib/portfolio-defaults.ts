@@ -28,24 +28,78 @@ export const defaultPortfolioContent: PortfolioContent = {
       id: "frontend",
       title: "Frontend Systems",
       description:
-        "Building responsive, performant user interfaces with modern frameworks and state management patterns.",
+        "Building responsive, performant user interfaces with modern frameworks, state management patterns, and pixel-perfect designs that scale across devices.",
       color: "var(--primary)",
       technologies: [
         { name: "React", level: 95 },
         { name: "Next.js", level: 90 },
         { name: "TypeScript", level: 92 },
+        { name: "Tailwind CSS", level: 90 },
       ],
     },
     {
       id: "backend",
       title: "Backend Logic",
       description:
-        "Architecting scalable APIs and services with robust error handling and performance optimization.",
+        "Architecting scalable APIs and services with robust error handling, performance optimization, and clean separation of concerns.",
       color: "var(--accent)",
       technologies: [
         { name: "Node.js", level: 92 },
         { name: "Express", level: 88 },
         { name: "REST APIs", level: 95 },
+        { name: "GraphQL", level: 78 },
+      ],
+    },
+    {
+      id: "data",
+      title: "Data & Databases",
+      description:
+        "Designing efficient database schemas, optimizing queries, and implementing data pipelines for analytics and reporting systems.",
+      color: "#10b981",
+      technologies: [
+        { name: "PostgreSQL", level: 90 },
+        { name: "MySQL", level: 85 },
+        { name: "MongoDB", level: 80 },
+        { name: "Redis", level: 75 },
+      ],
+    },
+    {
+      id: "security",
+      title: "Security Engineering",
+      description:
+        "Implementing authentication systems, access controls, data encryption, and security best practices to protect user data and applications.",
+      color: "#ef4444",
+      technologies: [
+        { name: "OAuth / JWT", level: 90 },
+        { name: "Role-Based Access", level: 88 },
+        { name: "API Security", level: 85 },
+        { name: "Data Encryption", level: 80 },
+      ],
+    },
+    {
+      id: "devops",
+      title: "DevOps & Cloud",
+      description:
+        "Deploying and managing applications on cloud platforms with CI/CD pipelines, containerization, and infrastructure automation.",
+      color: "#f59e0b",
+      technologies: [
+        { name: "AWS", level: 85 },
+        { name: "Docker", level: 82 },
+        { name: "CI/CD Pipelines", level: 88 },
+        { name: "Vercel / Netlify", level: 92 },
+      ],
+    },
+    {
+      id: "delivery",
+      title: "Agile Delivery",
+      description:
+        "Managing projects with agile methodologies, version control workflows, and collaborative development practices for efficient team delivery.",
+      color: "#8b5cf6",
+      technologies: [
+        { name: "Git / GitHub", level: 95 },
+        { name: "Agile / Scrum", level: 85 },
+        { name: "Code Review", level: 90 },
+        { name: "Technical Docs", level: 82 },
       ],
     },
   ],
