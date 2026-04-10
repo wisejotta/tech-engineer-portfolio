@@ -5,7 +5,7 @@ import { ArrowDown, Github, Linkedin, Mail } from "lucide-react"
 import { Button } from "@/components/ui/button"
 
 const techStack = [
-  "React", "Next.js", "TypeScript", "Node.js", "PostgreSQL", "AWS", "Python", "GraphQL"
+  "React", "Next.js", "TypeScript", "Node.js", "PostgreSQL", "WordPress", "PHP", "MongoDB"
 ]
 
 export function Hero() {
@@ -92,9 +92,8 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 1 }}
           className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-8 leading-relaxed"
         >
-          I architect enterprise-grade systems that power millions of users. From distributed 
-          backends to pixel-perfect interfaces, I transform complex challenges into elegant, 
-          scalable solutions.
+          Full-stack developer building production-ready platforms for security operations, 
+          transport logistics, and e-learning. Based in South Africa, serving clients globally.
         </motion.p>
         
         {/* Tech stack chips */}

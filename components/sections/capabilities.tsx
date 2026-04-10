@@ -38,12 +38,12 @@ const capabilities = [
     title: "Backend Logic",
     description: "Architecting scalable APIs and services with robust error handling and performance optimization.",
     technologies: [
-      { name: "Node.js", level: 90 },
+      { name: "Node.js", level: 92 },
       { name: "Express", level: 88 },
-      { name: "GraphQL", level: 82 },
       { name: "REST APIs", level: 95 },
-      { name: "Python", level: 78 },
-      { name: "Go", level: 65 },
+      { name: "PHP/WordPress", level: 90 },
+      { name: "Python", level: 75 },
+      { name: "GraphQL", level: 78 },
     ],
     color: "var(--accent)",
   },
@@ -232,10 +232,10 @@ export function Capabilities() {
         <AnimatedSection delay={0.3}>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mt-16 pt-16 border-t border-border/30">
             {[
-              { icon: Code2, label: "Lines Shipped", value: "2M+" },
-              { icon: Globe, label: "Users Impacted", value: "10M+" },
-              { icon: Cpu, label: "Systems Architected", value: "25+" },
-              { icon: GitBranch, label: "Engineers Mentored", value: "30+" },
+              { icon: Code2, label: "Projects Delivered", value: "50+" },
+              { icon: Globe, label: "Countries Served", value: "15+" },
+              { icon: Cpu, label: "Platforms Built", value: "4" },
+              { icon: GitBranch, label: "Years Experience", value: "5+" },
             ].map((stat, index) => (
               <motion.div
                 key={stat.label}

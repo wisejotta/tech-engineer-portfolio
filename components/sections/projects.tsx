@@ -6,44 +6,54 @@ import { AnimatedSection, StaggerContainer, StaggerItem } from "@/components/ui/
 
 const projects = [
   {
-    title: "Enterprise Data Platform",
-    description: "Led the architecture of a unified data platform processing 50M+ daily events. Built real-time pipelines, automated ETL workflows, and self-service analytics dashboards serving 200+ internal teams.",
-    image: "/placeholder-project-1.jpg",
-    tags: ["Python", "Apache Kafka", "Snowflake", "dbt", "AWS"],
-    link: "#",
-    github: "#",
+    title: "Audazes Security Platform",
+    description: "End-to-end security operations and asset management platform for enterprise clients. Built real-time monitoring dashboards, incident response workflows, and asset tracking with GPS integration. Handles 24/7 security operations across multiple client sites.",
+    image: "/projects/audazes-screenshot.jpg",
+    tags: ["React", "Node.js", "PostgreSQL", "WebSockets", "AWS"],
+    link: "https://audazes.vip",
+    github: null,
     featured: true,
   },
   {
-    title: "Financial Services API Gateway",
-    description: "Designed and implemented a high-throughput API gateway handling $2B+ in annual transaction volume. Features sub-50ms latency, comprehensive audit logging, and PCI-DSS compliance.",
-    image: "/placeholder-project-2.jpg",
-    tags: ["Go", "gRPC", "Redis", "PostgreSQL", "Kubernetes"],
-    link: "#",
-    github: "#",
+    title: "GoodMove Transport Platform",
+    description: "Comprehensive transport logistics solution serving companies, churches, and event organizers across South Africa. Features fleet management, real-time booking system, route optimization, and automated dispatch. Processes hundreds of bookings monthly.",
+    image: "/projects/goodmove-screenshot.jpg",
+    tags: ["Next.js", "TypeScript", "PostgreSQL", "Google Maps API", "Stripe"],
+    link: "https://goodmove.co.za",
+    github: null,
     featured: true,
   },
   {
-    title: "Real-Time Collaboration Suite",
-    description: "Full-stack collaboration platform with operational transforms, presence indicators, and conflict-free replicated data types. Powers 50K+ concurrent users with 99.99% uptime.",
-    image: "/placeholder-project-3.jpg",
-    tags: ["TypeScript", "WebSockets", "CRDTs", "React", "Node.js"],
-    link: "#",
-    github: "#",
+    title: "ABC Academy LMS",
+    description: "Digital learning management system focused on IT skill development. Built interactive course delivery, progress tracking, certification system, and admin dashboards. Empowers learners with structured pathways from beginner to advanced IT competencies.",
+    image: "/projects/abc-academy-screenshot.jpg",
+    tags: ["React", "Node.js", "MongoDB", "Video Streaming", "REST API"],
+    link: "https://abc-academy.co.za",
+    github: null,
     featured: false,
   },
   {
-    title: "ML Model Serving Infrastructure",
-    description: "Production ML infrastructure supporting model versioning, A/B testing, and auto-scaling. Reduced model deployment time from weeks to hours with automated CI/CD pipelines.",
-    image: "/placeholder-project-4.jpg",
-    tags: ["Python", "FastAPI", "Docker", "MLflow", "Terraform"],
-    link: "#",
-    github: "#",
+    title: "Fiverr WordPress Portfolio",
+    description: "Established freelance practice delivering 50+ custom WordPress solutions for international clients. Specializing in business websites, e-commerce stores, and landing pages with focus on performance optimization, SEO, and conversion-driven design.",
+    image: "/projects/fiverr-wordpress-screenshot.jpg",
+    tags: ["WordPress", "PHP", "WooCommerce", "Elementor", "SEO"],
+    link: "https://fiverr.com/jetrodacosta",
+    github: null,
     featured: false,
   },
 ]
 
-function ProjectCard({ project, index }: { project: typeof projects[0]; index: number }) {
+type Project = {
+  title: string
+  description: string
+  image: string
+  tags: string[]
+  link: string
+  github: string | null
+  featured: boolean
+}
+
+function ProjectCard({ project, index }: { project: Project; index: number }) {
   const x = useMotionValue(0)
   const y = useMotionValue(0)
   
@@ -91,42 +101,51 @@ function ProjectCard({ project, index }: { project: typeof projects[0]; index: n
           }}
         />
         
-        {/* Project image placeholder */}
+        {/* Project image */}
         <div className={`relative overflow-hidden bg-secondary/30 ${project.featured ? "aspect-[16/10]" : "aspect-video"}`}>
-          <motion.div
-            className="absolute inset-0 bg-gradient-to-br from-primary/20 to-accent/20"
+          <motion.img
+            src={project.image}
+            alt={`${project.title} screenshot`}
+            className="absolute inset-0 w-full h-full object-cover"
             initial={{ scale: 1 }}
             whileHover={{ scale: 1.05 }}
             transition={{ duration: 0.6 }}
           />
-          <div className="absolute inset-0 flex items-center justify-center text-muted-foreground/30">
-            <span className="text-6xl font-bold">{String(index + 1).padStart(2, "0")}</span>
+          {/* Project number overlay */}
+          <div className="absolute top-4 left-4 px-3 py-1 bg-background/80 backdrop-blur-sm rounded-full border border-border/50">
+            <span className="text-sm font-mono text-primary">{String(index + 1).padStart(2, "0")}</span>
           </div>
           
           {/* Hover overlay */}
           <motion.div
-            className="absolute inset-0 bg-background/80 flex items-center justify-center gap-4 opacity-0 group-hover:opacity-100 transition-opacity"
+            className="absolute inset-0 bg-background/80 backdrop-blur-sm flex items-center justify-center gap-4 opacity-0 group-hover:opacity-100 transition-opacity"
             initial={{ opacity: 0 }}
             whileHover={{ opacity: 1 }}
           >
             <motion.a
               href={project.link}
+              target="_blank"
+              rel="noopener noreferrer"
               className="p-3 rounded-full bg-primary text-primary-foreground"
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.95 }}
-              aria-label="View project"
+              aria-label="View live project"
             >
               <ArrowUpRight className="w-5 h-5" />
             </motion.a>
-            <motion.a
-              href={project.github}
-              className="p-3 rounded-full bg-secondary text-secondary-foreground"
-              whileHover={{ scale: 1.1 }}
-              whileTap={{ scale: 0.95 }}
-              aria-label="View on GitHub"
-            >
-              <Github className="w-5 h-5" />
-            </motion.a>
+            {project.github && (
+              <motion.a
+                href={project.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-3 rounded-full bg-secondary text-secondary-foreground"
+                whileHover={{ scale: 1.1 }}
+                whileTap={{ scale: 0.95 }}
+                aria-label="View on GitHub"
+              >
+                <Github className="w-5 h-5" />
+              </motion.a>
+            )}
           </motion.div>
         </div>
         
