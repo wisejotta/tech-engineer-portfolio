@@ -5,45 +5,58 @@ import { AnimatedSection, StaggerContainer, StaggerItem } from "@/components/ui/
 import { GraduationCap, BookOpen, Calendar, Award, BadgeCheck, ExternalLink } from "lucide-react"
 import type { EducationItem } from "@/lib/portfolio-types"
 
-// Certifications and badges data
+// Certifications and badges data from CV
 const certifications = [
   {
-    name: "AWS Cloud Practitioner",
-    issuer: "Amazon Web Services",
-    date: "2024",
-    credentialUrl: "https://aws.amazon.com/certification/",
+    name: "AWS Cloud Practitioner Training",
+    issuer: "AWS Skill Builder, Cape Town",
+    date: "2026",
+    credentialUrl: "https://explore.skillbuilder.aws/learn/course/134/cloud-practitioner-essentials",
     icon: "aws",
   },
   {
-    name: "Meta Front-End Developer",
-    issuer: "Meta (Coursera)",
-    date: "2023",
-    credentialUrl: "https://www.coursera.org/professional-certificates/meta-front-end-developer",
-    icon: "meta",
+    name: "AWS AI Practitioner Training",
+    issuer: "AWS Skill Builder, Cape Town",
+    date: "2026",
+    credentialUrl: "https://explore.skillbuilder.aws/learn",
+    icon: "aws",
   },
   {
-    name: "JavaScript Algorithms & Data Structures",
-    issuer: "freeCodeCamp",
-    date: "2022",
-    credentialUrl: "https://www.freecodecamp.org/certification/",
-    icon: "freecodecamp",
+    name: "DevOps Foundations",
+    issuer: "LinkedIn Learning",
+    date: "2025",
+    credentialUrl: "https://www.linkedin.com/learning/",
+    icon: "linkedin",
   },
   {
-    name: "Responsive Web Design",
-    issuer: "freeCodeCamp",
-    date: "2022",
-    credentialUrl: "https://www.freecodecamp.org/certification/",
-    icon: "freecodecamp",
+    name: "Agile Software Development",
+    issuer: "LinkedIn Learning",
+    date: "2025",
+    credentialUrl: "https://www.linkedin.com/learning/",
+    icon: "linkedin",
+  },
+  {
+    name: "Certified Chaplain (Firefighting & First Aid)",
+    issuer: "IEPAMEC Brazil",
+    date: "2019",
+    credentialUrl: "#",
+    icon: "certificate",
   },
 ]
 
 const badges = [
-  { name: "TypeScript Expert", color: "from-blue-500 to-blue-700" },
-  { name: "React Specialist", color: "from-cyan-500 to-cyan-700" },
-  { name: "Node.js Developer", color: "from-green-500 to-green-700" },
-  { name: "Full-Stack Engineer", color: "from-purple-500 to-purple-700" },
-  { name: "Cloud Practitioner", color: "from-orange-500 to-orange-700" },
-  { name: "Database Design", color: "from-rose-500 to-rose-700" },
+  { name: "React", color: "from-cyan-500 to-cyan-700" },
+  { name: "TypeScript", color: "from-blue-500 to-blue-700" },
+  { name: "Node.js", color: "from-green-500 to-green-700" },
+  { name: "PostgreSQL", color: "from-indigo-500 to-indigo-700" },
+  { name: "Supabase", color: "from-emerald-500 to-emerald-700" },
+  { name: "RBAC / RLS", color: "from-red-500 to-red-700" },
+  { name: "JWT Auth", color: "from-orange-500 to-orange-700" },
+  { name: "System Design", color: "from-purple-500 to-purple-700" },
+  { name: "API Design", color: "from-rose-500 to-rose-700" },
+  { name: "HubSpot CMS", color: "from-amber-500 to-amber-700" },
+  { name: "WordPress", color: "from-sky-500 to-sky-700" },
+  { name: "Git", color: "from-gray-600 to-gray-800" },
 ]
 
 function EducationCard({ item }: { item: EducationItem }) {
