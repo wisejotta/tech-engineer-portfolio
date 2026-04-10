@@ -3,6 +3,7 @@
 import { motion } from "framer-motion"
 import { ArrowDown, Github, Linkedin, Mail } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import { ProfileBar } from "./profile-bar"
 
 const techStack = [
   "React", "Next.js", "TypeScript", "Node.js", "PostgreSQL", "WordPress", "PHP", "MongoDB"
@@ -10,7 +11,7 @@ const techStack = [
 
 export function Hero() {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
+    <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-20">
       {/* Animated background grid */}
       <div className="absolute inset-0 bg-grid opacity-30" />
       
@@ -44,20 +45,8 @@ export function Hero() {
       
       {/* Content */}
       <div className="relative z-10 max-w-5xl mx-auto px-6 text-center">
-        {/* Name badge */}
-        <motion.div
-          initial={{ opacity: 0, scale: 0.9 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.5, delay: 0.1 }}
-          className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary/10 border border-primary/20 mb-8"
-        >
-          <span className="relative flex h-2 w-2">
-            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-            <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-400" />
-          </span>
-          <span className="text-sm font-medium text-foreground">Jetro Da Costa</span>
-          <span className="text-muted-foreground text-sm">Software Engineer</span>
-        </motion.div>
+        {/* Expandable Profile Bar */}
+        <ProfileBar />
         
         {/* Main headline - animated word by word */}
         <div className="overflow-hidden mb-6">
