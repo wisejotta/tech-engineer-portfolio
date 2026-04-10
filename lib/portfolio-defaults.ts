@@ -13,12 +13,32 @@ export const defaultPortfolioContent: PortfolioContent = {
       featured: true,
     },
     {
-      title: "GoodMove Transport Platform",
+      title: "GoodMove Transport Logistics",
       description:
         "Comprehensive transport logistics solution serving companies, churches, and event organizers across South Africa. Features fleet management, real-time booking system, route optimization, and automated dispatch. Processes hundreds of bookings monthly.",
       image: "/projects/goodmove-screenshot.jpg",
       tags: ["Next.js", "TypeScript", "PostgreSQL", "Google Maps API", "Stripe"],
       link: "https://goodmove.co.za",
+      github: null,
+      featured: true,
+    },
+    {
+      title: "ABC Academy Gamified IT LMS",
+      description:
+        "Educational platform with gamified learning experience for IT students. Features interactive modules, progress tracking, achievement badges, and adaptive learning paths. Designed to make technical education engaging and accessible.",
+      image: "/projects/abc-academy-screenshot.jpg",
+      tags: ["React", "TypeScript", "Gamification", "LMS", "PostgreSQL"],
+      link: null,
+      github: null,
+      featured: true,
+    },
+    {
+      title: "Fiverr Web Dev Portfolio",
+      description:
+        "Collection of responsive websites built for small businesses and personal brands. Includes custom WordPress themes, landing pages, and full-stack applications. Delivered complete client solutions from requirements gathering to deployment.",
+      image: "/projects/fiverr-portfolio-screenshot.jpg",
+      tags: ["WordPress", "PHP", "HTML", "CSS", "JavaScript"],
+      link: "https://fiverr.com/wisejotta",
       github: null,
       featured: true,
     },
