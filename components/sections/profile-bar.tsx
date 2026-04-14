@@ -9,15 +9,16 @@ const bio = {
   name: "Jetro Da Costa",
   title: "Software Engineer",
   location: "South Africa",
-  email: "jetro@dacosta.dev",
-  summary: "Full-stack developer with 5+ years of experience building production-ready platforms. I specialize in creating scalable web applications for security operations, transport logistics, and e-learning sectors. My approach combines clean architecture with user-centered design to deliver solutions that make a real impact.",
+  email: "enilson.mvc@gmail.com",
+  summary:
+  "Full-stack Software Engineer with 4+ years of experience building production-ready platforms. I specialize in developing scalable web applications across security operations, transport logistics, and e-learning sectors. My strength lies in translating real-world business workflows into efficient digital systems tailored to each industry’s context and operational needs. I apply internationally recognized standards, including ISO principles, to design software that promotes structure, security, compliance, and auditability. My approach combines clean architecture, business-focused problem solving, and user-centered design to deliver solutions with measurable real-world impact.",
   highlights: [
-    "Founded Audazes Security Platform - enterprise security operations",
-    "Built GoodMove - transport logistics serving companies & events",
-    "Created ABC Academy LMS - digital IT skills training",
-    "50+ WordPress projects delivered globally via Fiverr",
-  ],
-  availability: "Open to opportunities in the EU market",
+  "Led the design and development of Audazes Safe Portal — a platform for security operations and oversight",
+  "Designed and developed GoodMove — a transport logistics platform for companies and workplaces",
+  "Developed ABC Academy LMS — a digital platform for IT skills learning and staff training",
+  "Delivered 100+ WordPress websites for clients worldwide through Fiverr"
+],
+  availability: "Open to remote opportunities and relocation within the EU market",
 }
 
 export function ProfileBar() {
@@ -71,7 +72,7 @@ export function ProfileBar() {
           {/* Profile image */}
           <div className="relative w-8 h-8 rounded-full overflow-hidden border-2 border-primary/30">
             <img
-              src="/jetro-portrait.png"
+              src="/jetro-portrait.jpg"
               alt="Jetro Da Costa"
               className="w-full h-full object-cover"
             />
@@ -117,7 +118,7 @@ export function ProfileBar() {
                 >
                   <div className="relative w-32 h-32 md:w-40 md:h-40 rounded-2xl overflow-hidden border-2 border-primary/30 mx-auto md:mx-0">
                     <img
-                      src="/jetro-portrait.png"
+                      src="/jetro-portrait.jpg"
                       alt="Jetro Da Costa"
                       className="w-full h-full object-cover"
                     />
@@ -208,7 +209,7 @@ export function ProfileBar() {
               >
                 <div className="relative w-10 h-10 rounded-full overflow-hidden border-2 border-primary/30">
                   <img
-                    src="/jetro-portrait.png"
+                    src="/jetro-portrait.jpg"
                     alt="Jetro Da Costa"
                     className="w-full h-full object-cover"
                   />
