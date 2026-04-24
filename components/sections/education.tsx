@@ -59,40 +59,90 @@ const badges = [
   { name: "Git", color: "from-gray-600 to-gray-800" },
 ]
 
+const moduleSeeds: Record<string, string[]> = {
+  "Advanced Diploma in ICT": [
+    "Advanced Programming",
+    "Software Architecture",
+    "Distributed Systems",
+    "Cloud Application Development",
+    "Project Management for ICT",
+    "Capstone System Design",
+  ],
+  "Diploma in IT": [
+    "Programming Fundamentals",
+    "Object-Oriented Design",
+    "Database Design & SQL",
+    "Web Development",
+    "Systems Analysis",
+    "Agile Team Collaboration",
+  ],
+  "Higher Certificate": [
+    "Business Communication",
+    "Business Operations",
+    "Project Coordination",
+    "Entrepreneurship Basics",
+    "Professional Practice",
+    "Customer Relationship Management",
+  ],
+}
+
 function EducationCard({ item }: { item: EducationItem }) {
+  const modules = moduleSeeds[item.degree] ?? ["Software Engineering Foundations", "Professional Practice"]
+
   return (
     <StaggerItem>
       <motion.article
-        className="glass p-6 rounded-xl border border-border/30 hover:border-primary/30 transition-colors h-full"
+        className="group h-full [perspective:1200px]"
         whileHover={{ y: -4 }}
       >
-        <div className="flex items-start justify-between gap-4 mb-4">
-          <div className="space-y-2">
-            <div className="inline-flex items-center gap-2 text-primary text-sm font-medium">
-              <GraduationCap className="w-4 h-4" />
-              {item.degree}
+        <div className="relative h-full min-h-[340px] rounded-xl [transform-style:preserve-3d] transition-transform duration-700 group-hover:[transform:rotateY(180deg)]">
+          <div className="glass absolute inset-0 rounded-xl border border-border/30 p-6 [backface-visibility:hidden]">
+            <div className="flex items-start justify-between gap-4 mb-4">
+              <div className="space-y-2">
+                <div className="inline-flex items-center gap-2 text-primary text-sm font-medium">
+                  <GraduationCap className="w-4 h-4" />
+                  {item.degree}
+                </div>
+                <h3 className="text-xl font-semibold">{item.major}</h3>
+              </div>
+              <div className="text-sm text-muted-foreground inline-flex items-center gap-2">
+                <Calendar className="w-4 h-4" />
+                {item.period}
+              </div>
             </div>
-            <h3 className="text-xl font-semibold">{item.major}</h3>
+
+            <div className="inline-flex items-center gap-2 text-foreground/90 mb-4">
+              <BookOpen className="w-4 h-4 text-primary" />
+              <span>{item.university}</span>
+            </div>
+
+            <ul className="space-y-2 text-sm text-muted-foreground">
+              {item.highlights.map((point) => (
+                <li key={point} className="flex gap-2 items-start">
+                  <span className="text-primary mt-1">-</span>
+                  <span>{point}</span>
+                </li>
+              ))}
+            </ul>
           </div>
-          <div className="text-sm text-muted-foreground inline-flex items-center gap-2">
-            <Calendar className="w-4 h-4" />
-            {item.period}
+
+          <div className="glass absolute inset-0 rounded-xl border border-primary/30 p-6 [transform:rotateY(180deg)] [backface-visibility:hidden]">
+            <h4 className="text-lg font-semibold text-foreground mb-1">Seed Modules</h4>
+            <p className="text-sm text-muted-foreground mb-4">
+              Core modules that shaped this qualification and practical delivery.
+            </p>
+            <ul className="grid grid-cols-1 gap-2 text-sm">
+              {modules.map((module) => (
+                <li
+                  key={module}
+                  className="rounded-md border border-border/40 bg-card/80 px-3 py-2 text-foreground/90"
+                >
+                  {module}
+                </li>
+              ))}
+            </ul>
           </div>
         </div>
-
-        <div className="inline-flex items-center gap-2 text-foreground/90 mb-4">
-          <BookOpen className="w-4 h-4 text-primary" />
-          <span>{item.university}</span>
-        </div>
-
-        <ul className="space-y-2 text-sm text-muted-foreground">
-          {item.highlights.map((point) => (
-            <li key={point} className="flex gap-2 items-start">
-              <span className="text-primary mt-1">-</span>
-              <span>{point}</span>
-            </li>
-          ))}
-        </ul>
       </motion.article>
     </StaggerItem>
   )
