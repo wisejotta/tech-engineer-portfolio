@@ -30,31 +30,6 @@ const iconMap = {
   delivery: GitBranch,
 } as const
 
-function SkillBar({ name, level, delay }: { name: string; level: number; delay: number }) {
-  return (
-    <motion.div
-      initial={{ opacity: 0, x: -20 }}
-      animate={{ opacity: 1, x: 0 }}
-      exit={{ opacity: 0, x: 20 }}
-      transition={{ duration: 0.4, delay }}
-      className="space-y-2"
-    >
-      <div className="flex items-center justify-between">
-        <span className="text-sm font-medium text-foreground">{name}</span>
-        <span className="text-xs font-mono text-muted-foreground">{level}%</span>
-      </div>
-      <div className="h-1.5 bg-secondary/50 rounded-full overflow-hidden">
-        <motion.div
-          className="h-full rounded-full bg-primary"
-          initial={{ width: 0 }}
-          animate={{ width: `${level}%` }}
-          transition={{ duration: 0.8, delay: delay + 0.2, ease: "easeOut" }}
-        />
-      </div>
-    </motion.div>
-  )
-}
-
 export function Capabilities({ capabilities }: { capabilities: Capability[] }) {
   const [activeCapability, setActiveCapability] = useState(capabilities[0])
   const ActiveIcon = iconMap[activeCapability.id as keyof typeof iconMap] || Layers
@@ -150,14 +125,21 @@ export function Capabilities({ capabilities }: { capabilities: Capability[] }) {
                   {activeCapability.description}
                 </p>
                 
-                <div className="space-y-4">
+                <div className="flex flex-wrap gap-3">
                   {activeCapability.technologies.map((tech, index) => (
-                    <SkillBar
+                    <motion.div
                       key={tech.name}
-                      name={tech.name}
-                      level={tech.level}
-                      delay={index * 0.1}
-                    />
+                      initial={{ opacity: 0, y: 10 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ duration: 0.35, delay: index * 0.06 }}
+                      className="inline-flex items-center gap-2 rounded-full border border-border/40 bg-card/70 px-4 py-2"
+                    >
+                      <span
+                        className="h-2.5 w-2.5 rounded-full"
+                        style={{ backgroundColor: activeCapability.color }}
+                      />
+                      <span className="text-sm font-medium text-foreground">{tech.name}</span>
+                    </motion.div>
                   ))}
                 </div>
               </motion.div>
