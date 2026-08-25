@@ -72,7 +72,7 @@ export function ProfileBar() {
           {/* Profile image */}
           <div className="relative w-8 h-8 rounded-full overflow-hidden border-2 border-primary/30">
             <img
-              src="/jetro-portrait.jpg"
+              src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/JC%20PROFILE%20SIN%20BG-U4wn1zit2KqWcu8g1vwVnYooKheRfZ.png"
               alt="Jetro Da Costa"
               className="w-full h-full object-cover"
             />
@@ -118,7 +118,7 @@ export function ProfileBar() {
                 >
                   <div className="relative w-32 h-32 md:w-40 md:h-40 rounded-2xl overflow-hidden border-2 border-primary/30 mx-auto md:mx-0">
                     <img
-                      src="/jetro-portrait.jpg"
+                      src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/JC%20PROFILE%20SIN%20BG-U4wn1zit2KqWcu8g1vwVnYooKheRfZ.png"
                       alt="Jetro Da Costa"
                       className="w-full h-full object-cover"
                     />
@@ -209,7 +209,7 @@ export function ProfileBar() {
               >
                 <div className="relative w-10 h-10 rounded-full overflow-hidden border-2 border-primary/30">
                   <img
-                    src="/jetro-portrait.jpg"
+                    src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/JC%20PROFILE%20SIN%20BG-U4wn1zit2KqWcu8g1vwVnYooKheRfZ.png"
                     alt="Jetro Da Costa"
                     className="w-full h-full object-cover"
                   />
