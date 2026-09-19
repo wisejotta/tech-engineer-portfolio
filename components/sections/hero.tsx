@@ -6,7 +6,7 @@ import { Button } from "@/components/ui/button"
 import { ProfileBar } from "./profile-bar"
 
 const techStack = [
-  "React", "Next.js", "TypeScript", "Node.js", "PostgreSQL", "WordPress", "PHP", "MongoDB"
+  "React", "TypeScript", "Next.js", "Node.js", "PostgreSQL", "Supabase", "RLS", "Git"
 ]
 
 export function Hero() {
@@ -81,8 +81,7 @@ export function Hero() {
           transition={{ duration: 0.6, delay: 1 }}
           className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto mb-8 leading-relaxed"
         >
-          Full-stack developer building production-ready platforms for security operations, 
-          transport logistics, and e-learning. Based in South Africa, serving clients globally.
+          I build operational software that turns complex business workflows into reliable digital systems. Full-stack engineering across application architecture, data, permissions, workflows, and production delivery.
         </motion.p>
         
         {/* Tech stack chips */}
@@ -122,7 +121,7 @@ export function Hero() {
             asChild
           >
             <a href="#projects">
-              <span className="relative z-10">View Projects</span>
+              <span className="relative z-10">View Selected Work</span>
               <motion.div
                 className="absolute inset-0 bg-accent"
                 initial={{ x: "-100%" }}
@@ -137,7 +136,7 @@ export function Hero() {
             className="border-border/50 hover:border-primary/50 hover:bg-primary/5"
             asChild
           >
-            <a href="#contact">Get in Touch</a>
+            <a href="#contact">Contact Me</a>
           </Button>
         </motion.div>
         
