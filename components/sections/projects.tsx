@@ -2,6 +2,7 @@
 
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion"
 import { ArrowUpRight, Github } from "lucide-react"
+import Link from "next/link"
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/components/ui/animated-section"
 import type { Project } from "@/lib/portfolio-types"
 
@@ -74,17 +75,27 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
             initial={{ opacity: 0 }}
             whileHover={{ opacity: 1 }}
           >
-            <motion.a
-              href={project.link}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-3 rounded-full bg-primary text-primary-foreground"
-              whileHover={{ scale: 1.1 }}
-              whileTap={{ scale: 0.95 }}
-              aria-label="View live project"
-            >
-              <ArrowUpRight className="w-5 h-5" />
-            </motion.a>
+            {project.title.includes("Audazes") ? (
+              <Link
+                href="/work/audazes"
+                className="p-3 rounded-full bg-primary text-primary-foreground"
+                aria-label="Explore Audazes case study"
+              >
+                <ArrowUpRight className="w-5 h-5" />
+              </Link>
+            ) : (
+              <motion.a
+                href={project.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-3 rounded-full bg-primary text-primary-foreground"
+                whileHover={{ scale: 1.1 }}
+                whileTap={{ scale: 0.95 }}
+                aria-label="View live project"
+              >
+                <ArrowUpRight className="w-5 h-5" />
+              </motion.a>
+            )}
             {project.github && (
               <motion.a
                 href={project.github}
