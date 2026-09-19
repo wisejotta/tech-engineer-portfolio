@@ -5,7 +5,7 @@ export const defaultPortfolioContent: PortfolioContent = {
     {
       title: "Audazes Safe Portal",
       description:
-        "Multi-tenant operational platform for a private security company. Implemented role-based access control (RLS), audit logging, and incident management workflows. Integrated IT governance and ISO-aligned controls into system architecture with modules for operations, incidents, shifts, assets, HR, payroll, CCTV, and reporting.",
+        "Multi-tenant security operations platform turning workforce, compliance, assets, incidents, documents, and reporting into one auditable operational system.",
       image: "/projects/audazes-screenshot.jpg",
       tags: ["React", "TypeScript", "Vite", "Tailwind CSS", "Supabase", "PostgreSQL"],
       link: "https://audazes.vip",
@@ -13,9 +13,9 @@ export const defaultPortfolioContent: PortfolioContent = {
       featured: true,
     },
     {
-      title: "GoodMove Transport Logistics",
+      title: "GoodMove — Transport Operations",
       description:
-        "Comprehensive transport logistics solution serving companies, churches, and event organizers across South Africa. Features fleet management, real-time booking system, route optimization, and automated dispatch. Processes hundreds of bookings monthly.",
+        "Transport coordination platform connecting organisations, drivers, supervisors, and passengers through scheduling, trip workflows, route tracking, and operational status.",
       image: "/projects/goodmove-screenshot.jpg",
       tags: ["Next.js", "TypeScript", "PostgreSQL", "Google Maps API", "Stripe"],
       link: "https://goodmove.co.za",
@@ -23,9 +23,9 @@ export const defaultPortfolioContent: PortfolioContent = {
       featured: true,
     },
     {
-      title: "ABC Academy Gamified IT LMS",
+      title: "ABC Academy — IT Learning Platform",
       description:
-        "Educational platform with gamified learning experience for IT students. Features interactive modules, progress tracking, achievement badges, and adaptive learning paths. Designed to make technical education engaging and accessible.",
+        "Learning platform for IT education with structured modules, progress tracking, achievements, and interactive learning workflows.",
       image: "/projects/abc-academy-screenshot.jpg",
       tags: ["React", "TypeScript", "Gamification", "LMS", "PostgreSQL"],
       link: "https://abc-academy.co.za",
@@ -33,9 +33,9 @@ export const defaultPortfolioContent: PortfolioContent = {
       featured: true,
     },
     {
-      title: "Fiverr Web Dev Portfolio",
+      title: "Client Web Development — 100+ Projects",
       description:
-        "Collection of responsive websites built for small businesses and personal brands. Includes custom WordPress themes, landing pages, and full-stack applications. Delivered complete client solutions from requirements gathering to deployment.",
+        "100+ client web projects spanning WordPress, CMS implementations, landing pages, and custom web experiences from requirements through delivery.",
       image: "/projects/fiverr-portfolio-screenshot.jpg",
       tags: ["WordPress", "PHP", "HTML", "CSS", "JavaScript"],
       link: "https://www.fiverr.com/wisejotta",
@@ -254,14 +254,8 @@ export const defaultPortfolioContent: PortfolioContent = {
   contactLinks: [
     {
       label: "Email",
-      value: "enilson.mvc@gmail.com",
-      href: "mailto:enilson.mvc@gmail.com",
-      copyable: true,
-    },
-    {
-      label: "Phone",
-      value: "+27 62 024 7193",
-      href: "tel:+27620247193",
+      value: "jetro@dacosta.dev",
+      href: "mailto:jetro@dacosta.dev",
       copyable: true,
     },
     {
@@ -277,10 +271,6 @@ export const defaultPortfolioContent: PortfolioContent = {
       copyable: false,
     },
     {
-      label: "Linktree",
-      value: "wisejotta",
-      href: "https://linktr.ee/wisejotta",
-      copyable: false,
-    },
+      
   ],
 }
