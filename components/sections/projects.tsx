@@ -148,8 +148,7 @@ export function Projects({ projects }: { projects: Project[] }) {
           </div>
           <h2 className="text-4xl md:text-5xl font-bold mb-4">Featured Work</h2>
           <p className="text-muted-foreground text-lg max-w-2xl mb-16">
-            Enterprise systems I&apos;ve architected and led. Each project represents complex 
-            technical challenges solved with scalable, maintainable solutions.
+            Selected systems that demonstrate how I approach architecture, data, security, workflows, and production delivery. Explore the work, then inspect the evidence.
           </p>
         </AnimatedSection>
         
