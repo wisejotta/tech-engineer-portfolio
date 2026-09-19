@@ -139,14 +139,14 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
 
 export function Projects({ projects }: { projects: Project[] }) {
   return (
-    <section id="projects" className="py-32 px-6">
+    <section id="work" className="py-32 px-6">
       <div className="max-w-6xl mx-auto">
         <AnimatedSection>
           <div className="flex items-center gap-4 mb-4">
             <span className="text-primary font-mono text-sm">01</span>
             <div className="h-px flex-1 bg-border/50" />
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold mb-4">Featured Work</h2>
+          <h2 className="text-4xl md:text-5xl font-bold mb-4">Selected Work</h2>
           <p className="text-muted-foreground text-lg max-w-2xl mb-16">
             Selected systems that demonstrate how I approach architecture, data, security, workflows, and production delivery. Explore the work, then inspect the evidence.
           </p>

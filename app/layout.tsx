@@ -4,10 +4,10 @@ import { SmoothScrollProvider } from '@/components/smooth-scroll-provider'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Jetro Da Costa | Staff Software Engineer',
-  description: 'Staff Software Engineer architecting enterprise-grade systems at scale. Expertise in distributed systems, platform engineering, and technical leadership.',
+  title: 'Jetro Da Costa | Software Engineer — Platform & Systems',
+  description: 'Software Engineer building operational platforms and business workflows with application architecture, data, security, and maintainable systems.',
   generator: 'Next.js',
-  keywords: ['Jetro Da Costa', 'staff engineer', 'software architect', 'distributed systems', 'platform engineering', 'technical leadership', 'Go', 'TypeScript', 'Kubernetes'],
+  keywords: ['Jetro Da Costa', 'software engineer', 'platform engineering', 'systems engineering', 'operational software', 'TypeScript', 'PostgreSQL', 'Supabase', 'RLS'],
   authors: [{ name: 'Jetro Da Costa', url: 'https://dacosta.dev' }],
   openGraph: {
     type: 'website',
@@ -45,6 +45,7 @@ export const viewport: Viewport = {
   themeColor: '#0a0a0f',
   width: 'device-width',
   initialScale: 1,
+  maximumScale: 1,
 }
 
 export default function RootLayout({
