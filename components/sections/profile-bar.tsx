@@ -16,7 +16,7 @@ const bio = {
   "Led the design and development of Audazes Safe Portal — a platform for security operations and oversight",
   "Designed and developed GoodMove — a transport logistics platform for companies and workplaces",
   "Developed ABC Academy LMS — a digital platform for IT skills learning and staff training",
-  "Delivered 100+ WordPress websites for clients worldwide through Fiverr"
+  "Delivered more than 100 projects for clients in more than 10 countries through Fiverr"
 ],
   availability: "Open to remote opportunities and relocation within the EU market",
 }

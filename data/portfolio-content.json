@@ -41,16 +41,21 @@
     },
     {
       "title": "Client Web Development — 100+ Projects",
-      "description": "Client web projects spanning WordPress, CMS implementations, landing pages, and custom web experiences.",
-      "image": "/projects/fiverr-portfolio-screenshot.jpg",
+      "description": "More than 100 projects delivered across WordPress, CMS implementations, landing pages, and custom web experiences for clients in more than 10 countries.",
+      "image": "/projects/fiverr-live.png",
       "tags": ["WordPress", "PHP", "HTML", "CSS", "JavaScript"],
-      "link": "https://www.fiverr.com/wisejotta",
+"link": "https://www.fiverr.com/wisejotta",
       "github": null,
-      "featured": true,
-      "sortOrder": 3,
-      "isPublished": true,
-      "createdAt": "2026-04-10T19:47:22Z",
-      "updatedAt": "2026-04-10T19:47:22Z"
+      "featured": true
+    },
+    {
+      "title": "Wisejotta — Professional Profile",
+      "description": "A central profile and resource hub connecting my professional work, technical CV, social presence, and selected online projects.",
+      "image": "/projects/linktree-live.png",
+      "tags": ["Linktree", "Portfolio", "Professional Profile"],
+      "link": "https://linktr.ee/wisejotta",
+      "github": null,
+      "featured": false
     }
   ],
   "capabilities": [
@@ -109,8 +114,8 @@
   "contactLinks": [
     {
       "label": "Email",
-      "value": "jetro@dacosta.dev",
-      "href": "mailto:jetro@dacosta.dev",
+      "value": "enilson.mvc@gmail.com",
+      "href": "mailto:enilson.mvc@gmail.com",
       "copyable": true,
       "sortOrder": 0,
       "isPublished": true,

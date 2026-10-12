@@ -6,7 +6,7 @@ export const defaultPortfolioContent: PortfolioContent = {
       title: "Audazes Safe Portal",
       description:
         "Multi-tenant security operations platform turning workforce, compliance, assets, incidents, documents, and reporting into one auditable operational system.",
-      image: "/projects/audazes-screenshot.jpg",
+      image: "/projects/audazes-live.png",
       tags: ["React", "TypeScript", "Vite", "Tailwind CSS", "Supabase", "PostgreSQL"],
       link: "https://audazes.vip",
       github: null,
@@ -16,7 +16,7 @@ export const defaultPortfolioContent: PortfolioContent = {
       title: "GoodMove — Transport Operations",
       description:
         "Transport coordination platform connecting organisations, drivers, supervisors, and passengers through scheduling, trip workflows, route tracking, and operational status.",
-      image: "/projects/goodmove-screenshot.jpg",
+      image: "/projects/goodmove-live.png",
       tags: ["Next.js", "TypeScript", "PostgreSQL", "Google Maps API", "Stripe"],
       link: "https://goodmove.co.za",
       github: null,
@@ -26,7 +26,7 @@ export const defaultPortfolioContent: PortfolioContent = {
       title: "ABC Academy — IT Learning Platform",
       description:
         "Learning platform for IT education with structured modules, progress tracking, achievements, and interactive learning workflows.",
-      image: "/projects/abc-academy-screenshot.jpg",
+      image: "/projects/abc-live.png",
       tags: ["React", "TypeScript", "Gamification", "LMS", "PostgreSQL"],
       link: "https://abc-academy.co.za",
       github: null,
@@ -35,12 +35,22 @@ export const defaultPortfolioContent: PortfolioContent = {
     {
       title: "Client Web Development — 100+ Projects",
       description:
-        "100+ client web projects spanning WordPress, CMS implementations, landing pages, and custom web experiences from requirements through delivery.",
-      image: "/projects/fiverr-portfolio-screenshot.jpg",
+        "More than 100 projects delivered across WordPress, CMS implementations, landing pages, and custom web experiences for clients in more than 10 countries.",
+      image: "/projects/fiverr-live.png",
       tags: ["WordPress", "PHP", "HTML", "CSS", "JavaScript"],
       link: "https://www.fiverr.com/wisejotta",
       github: null,
       featured: true,
+    },
+    {
+      title: "Wisejotta — Professional Profile",
+      description:
+        "A central profile and resource hub connecting my professional work, technical CV, social presence, and selected online projects.",
+      image: "/projects/linktree-live.png",
+      tags: ["Linktree", "Portfolio", "Professional Profile"],
+      link: "https://linktr.ee/wisejotta",
+      github: null,
+      featured: false,
     },
   ],
   capabilities: [
