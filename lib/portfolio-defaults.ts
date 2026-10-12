@@ -270,7 +270,5 @@ export const defaultPortfolioContent: PortfolioContent = {
       href: "https://github.com/wisejotta",
       copyable: false,
     },
-    {
-      
   ],
 }
