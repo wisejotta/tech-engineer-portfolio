@@ -158,8 +158,11 @@ export function Projects({ projects }: { projects: Project[] }) {
             <div className="h-px flex-1 bg-border/50" />
           </div>
           <h2 className="text-4xl md:text-5xl font-bold mb-4">Selected Work</h2>
-          <p className="text-muted-foreground text-lg max-w-2xl mb-16">
+          <p className="text-muted-foreground text-lg max-w-2xl mb-4">
             Selected systems that demonstrate how I approach architecture, data, security, workflows, and production delivery. Explore the work, then inspect the evidence.
+          </p>
+          <p className="text-muted-foreground/70 text-sm max-w-2xl mb-16">
+            Images shown on these project cards are representative previews for context and may not reflect the current live interfaces.
           </p>
         </AnimatedSection>
         
