@@ -59,36 +59,7 @@ const badges = [
   { name: "Git", color: "from-gray-600 to-gray-800" },
 ]
 
-const moduleSeeds: Record<string, string[]> = {
-  "Advanced Diploma in ICT": [
-    "Advanced Programming",
-    "Software Architecture",
-    "Distributed Systems",
-    "Cloud Application Development",
-    "Project Management for ICT",
-    "Capstone System Design",
-  ],
-  "Diploma in IT": [
-    "Programming Fundamentals",
-    "Object-Oriented Design",
-    "Database Design & SQL",
-    "Web Development",
-    "Systems Analysis",
-    "Agile Team Collaboration",
-  ],
-  "Higher Certificate": [
-    "Business Communication",
-    "Business Operations",
-    "Project Coordination",
-    "Entrepreneurship Basics",
-    "Professional Practice",
-    "Customer Relationship Management",
-  ],
-}
-
 function EducationCard({ item }: { item: EducationItem }) {
-  const modules = moduleSeeds[item.degree] ?? ["Software Engineering Foundations", "Professional Practice"]
-
   return (
     <StaggerItem>
       <motion.article
@@ -126,22 +97,6 @@ function EducationCard({ item }: { item: EducationItem }) {
             </ul>
           </div>
 
-          <div className="glass absolute inset-0 rounded-xl border border-primary/30 p-6 [transform:rotateY(180deg)] [backface-visibility:hidden]">
-            <h4 className="text-lg font-semibold text-foreground mb-1">Seed Modules</h4>
-            <p className="text-sm text-muted-foreground mb-4">
-              Core modules that shaped this qualification and practical delivery.
-            </p>
-            <ul className="grid grid-cols-1 gap-2 text-sm">
-              {modules.map((module) => (
-                <li
-                  key={module}
-                  className="rounded-md border border-border/40 bg-card/80 px-3 py-2 text-foreground/90"
-                >
-                  {module}
-                </li>
-              ))}
-            </ul>
-          </div>
         </div>
       </motion.article>
     </StaggerItem>
