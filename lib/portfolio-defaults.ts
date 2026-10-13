@@ -5,7 +5,7 @@ export const defaultPortfolioContent: PortfolioContent = {
     {
       title: "Audazes Safe Portal",
       description:
-        "Multi-tenant security operations platform turning workforce, compliance, assets, incidents, documents, and reporting into one auditable operational system.",
+        "Security operations platform work focused on governance requirements, operational workflows, documentation, access controls, and platform planning. Feature availability should be confirmed against the current implementation.",
       image: "/projects/audazes-live.png",
       tags: ["React", "TypeScript", "Vite", "Tailwind CSS", "Supabase", "PostgreSQL"],
       link: "https://audazes.vip",
@@ -15,7 +15,7 @@ export const defaultPortfolioContent: PortfolioContent = {
     {
       title: "GoodMove — Transport Operations",
       description:
-        "Transport coordination platform prototype exploring scheduling, trip workflows, route tracking, and operational status for organisations, drivers, supervisors, and passengers.",
+        "Transport coordination prototype in development. The scope and functionality are exploratory and should not be interpreted as a production service.",
       image: "/projects/goodmove-live.png",
       tags: ["Next.js", "TypeScript", "PostgreSQL", "Google Maps API", "Stripe"],
       link: "https://goodmove.co.za",
@@ -25,7 +25,7 @@ export const defaultPortfolioContent: PortfolioContent = {
     {
       title: "ABC Academy — IT Learning Platform",
       description:
-        "IT learning platform prototype exploring structured modules, progress tracking, achievements, and interactive learning workflows.",
+        "IT learning platform prototype in development. Planned learning workflows are not represented as production functionality.",
       image: "/projects/abc-live.png",
       tags: ["React", "TypeScript", "Gamification", "LMS", "PostgreSQL"],
       link: "https://abc-academy.co.za",
@@ -35,7 +35,7 @@ export const defaultPortfolioContent: PortfolioContent = {
     {
       title: "Client Web Development — 100+ Projects",
       description:
-        "More than 100 projects delivered across WordPress, CMS implementations, landing pages, and custom web experiences for clients in more than 10 countries.",
+        "Approximately 100 client projects across WordPress, CMS implementations, landing pages, and custom web experiences. The count is approximate.",
       image: "/projects/fiverr-live.png",
       tags: ["WordPress", "PHP", "HTML", "CSS", "JavaScript"],
       link: "https://www.fiverr.com/wisejotta",
@@ -136,18 +136,17 @@ export const defaultPortfolioContent: PortfolioContent = {
   experiences: [
     {
       role: "IT Governance, Compliance & Platform Lead (Contract)",
-      company: "Audazes Safe Portal",
-      location: "Remote",
+      company: "Audazes, Lda",
+      location: "Luanda",
       period: "Jan 2026 - Present",
       description:
-        "Designed and led development of a multi-tenant operational platform for a private security company.",
+        "Establishes IT governance practices and translates operational and compliance requirements into technology processes, documentation, access controls, and platform requirements.",
       achievements: [
-        "Implemented role-based access control (RLS), audit logging, and incident management workflows",
-        "Integrated IT governance and ISO-aligned controls into system architecture",
-        "Defined data models, workflows, and system rules for operations, HR, and compliance",
-        "Built with React + TypeScript + Vite, Tailwind CSS/shadcn/ui, and Supabase/PostgreSQL",
+        "Develops documentation and control frameworks covering information security, data handling, acceptable technology use, and system access",
+        "Maps business workflows into digital processes for incident management, compliance monitoring, and operational reporting",
+        "Contributes to planning internal platforms for security operations, incident recording, compliance activities, and audit preparation",
       ],
-      technologies: ["React", "TypeScript", "Vite", "Tailwind CSS", "Supabase", "PostgreSQL"],
+      technologies: ["IT Governance", "Information Security", "Access Control", "Workflow Design", "Technical Documentation"],
       link: "https://audazes.vip",
     },
     {
@@ -197,23 +196,24 @@ export const defaultPortfolioContent: PortfolioContent = {
       link: null,
     },
     {
-      role: "Freelance Web Developer",
-      company: "Fiverr",
-      location: "Cape Town (Part-Time)",
+      role: "Freelance Software & Web Developer",
+      company: "Freelance",
+      location: "Remote, Cape Town",
       period: "Apr 2021 - Present",
       description:
-        "Designed and developed responsive websites for small businesses and personal brands.",
+        "Gathers client requirements, designs page flows and interfaces, develops responsive websites and web applications, and manages testing, revisions, and deployment.",
       achievements: [
-        "Built sites using WordPress, HTML, CSS, JavaScript and React",
-        "Delivered complete client solutions: requirements gathering, execution, and delivery",
+        "Develops responsive business websites and web applications using React, JavaScript, HTML, and CSS",
+        "Structures application data and database relationships according to project requirements",
+        "Diagnoses frontend issues and implements changes based on client feedback",
       ],
       technologies: ["WordPress", "React", "HTML", "CSS", "JavaScript"],
       link: null,
     },
     {
-      role: "Administrative Assistant",
+      role: "Admin & IT Support Assistant",
       company: "Audazes, Lda",
-      location: "Angola (Hybrid)",
+      location: "Luanda",
       period: "Feb 2019 - Dec 2019",
       description:
         "Supported executive tasks and legal document preparation.",
@@ -225,6 +225,48 @@ export const defaultPortfolioContent: PortfolioContent = {
       technologies: ["Document Management", "IT Support"],
       link: null,
     },
+    {
+      role: "Team Lead – Digital Content & Web Operations",
+      company: "ICAA",
+      location: "Remote, Cape Town",
+      period: "Jan 2020 - Dec 2021",
+      description: "Coordinated website content, publishing workflows, digital assets, and online user-experience improvements.",
+      achievements: [
+        "Managed publishing workflows across websites, blogs, and digital communication channels",
+        "Reviewed content for accuracy and consistency before publication",
+        "Coordinated contributors and recurring digital operations",
+      ],
+      technologies: ["Web Operations", "Digital Content", "Website Management"],
+      link: null,
+    },
+    {
+      role: "Administrative Assistant",
+      company: "Venues and Destinations Options",
+      location: "Cape Town",
+      period: "Jul 2018 - Dec 2018",
+      description: "Supported administrative records, documentation, correspondence, and team coordination.",
+      achievements: [
+        "Maintained client and operational information",
+        "Prepared and organised business documentation",
+        "Supported correspondence and internal coordination",
+      ],
+      technologies: ["Administration", "Documentation", "Information Management"],
+      link: null,
+    },
+    {
+      role: "Administrative Assistant",
+      company: "Audazes, Lda",
+      location: "Luanda",
+      period: "Jul 2015 - Jul 2017",
+      description: "Supported administrative documentation, executive scheduling, and operational coordination.",
+      achievements: [
+        "Maintained structured digital records and business documentation",
+        "Coordinated schedules, appointments, and follow-up activities",
+        "Managed document flows between stakeholders",
+      ],
+      technologies: ["Administration", "Documentation", "Operations"],
+      link: null,
+    },
   ],
   education: [
     {
@@ -232,40 +274,35 @@ export const defaultPortfolioContent: PortfolioContent = {
       major: "Applications Development",
       university: "Cape Peninsula University of Technology (CPUT)",
       period: "2024 - 2025",
-      highlights: [
-        "Advanced software development and application architecture",
-        "Focus on modern development practices and enterprise solutions",
-        "Capstone project in system design and implementation",
-      ],
+      highlights: [],
     },
     {
       degree: "Diploma in IT",
       major: "Software Development (NQF 6)",
       university: "Damelin College, Cape Town",
       period: "2020 - 2023",
-      highlights: [
-        "Built full-stack projects with relational databases and REST APIs",
-        "Focused on software architecture, OOP, and systems analysis",
-        "Collaborated in agile team projects with version control",
-      ],
+      highlights: [],
+    },
+    {
+      degree: "Diploma in Software Development",
+      major: "Software Development",
+      university: "Varsity College, Cape Town",
+      period: "2018 - 2019",
+      highlights: [],
     },
     {
       degree: "Higher Certificate",
       major: "Business Management Practice (NQF 5)",
       university: "Boston City Campus & Business College, Cape Town",
       period: "2016 - 2018",
-      highlights: [
-        "Foundation in business operations and management principles",
-        "Project management and organizational skills",
-        "Communication and professional development",
-      ],
+      highlights: [],
     },
   ],
   contactLinks: [
     {
       label: "Email",
-      value: "jetro@dacosta.dev",
-      href: "mailto:jetro@dacosta.dev",
+      value: "enilson.mvc@gmail.com",
+      href: "mailto:enilson.mvc@gmail.com",
       copyable: true,
     },
     {
