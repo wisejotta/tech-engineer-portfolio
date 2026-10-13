@@ -11,7 +11,7 @@ const bio = {
   location: "South Africa",
   email: "enilson.mvc@gmail.com",
   summary:
-  "Full-stack Software Engineer with 4+ years of experience building production-ready platforms. I specialize in developing scalable web applications across security operations, transport logistics, and e-learning sectors. My strength lies in translating real-world business workflows into efficient digital systems tailored to each industry’s context and operational needs. I apply internationally recognized standards, including ISO principles, to design software that promotes structure, security, compliance, and auditability. My approach combines clean architecture, business-focused problem solving, and user-centered design to deliver solutions with measurable real-world impact.",
+  "Software Engineer with 4+ years of experience building web applications and operational prototypes across security operations, transport logistics, and e-learning. My strength lies in translating real-world business workflows into structured digital systems tailored to each industry’s context and operational needs. I bring an engineering and governance mindset to software design, with attention to security, compliance requirements, auditability, and maintainability. My approach combines clear architecture, business-focused problem solving, and user-centered design.",
   highlights: [
   "Led the design and development of Audazes Safe Portal — a platform for security operations and oversight",
   "Designed and developed GoodMove — a transport logistics platform for companies and workplaces",
