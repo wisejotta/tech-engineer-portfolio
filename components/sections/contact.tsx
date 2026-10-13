@@ -137,8 +137,7 @@ export function Contact({ contactLinks }: { contactLinks: ContactLink[] }) {
             viewport={{ once: true }}
             className="text-lg text-muted-foreground max-w-xl mx-auto mb-8 leading-relaxed"
           >
-            Open to staff-level engineering roles, technical advisory, and high-impact 
-            consulting engagements. Let&apos;s discuss how I can help scale your engineering organization.
+            Open to software engineering opportunities in web application development, backend systems, and platform-focused work. Let&apos;s discuss how I can contribute to your team.
           </motion.p>
           
           <motion.div
