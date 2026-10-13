@@ -11,12 +11,12 @@ const bio = {
   location: "South Africa",
   email: "enilson.mvc@gmail.com",
   summary:
-  "Software Engineer with 4+ years of experience building web applications and operational prototypes across security operations, transport logistics, and e-learning. My strength lies in translating real-world business workflows into structured digital systems tailored to each industry’s context and operational needs. I bring an engineering and governance mindset to software design, with attention to security, compliance requirements, auditability, and maintainability. My approach combines clear architecture, business-focused problem solving, and user-centered design.",
+  "Software Engineer and Full-Stack Developer with experience designing, developing, and supporting web applications, business platforms, and SaaS solutions. My work includes application architecture, backend logic, REST APIs, database design, workflow automation, authentication, and system integration, alongside IT governance, information security, compliance, and access controls.",
   highlights: [
-  "Led the design and development of Audazes Safe Portal — a platform for security operations and oversight",
-  "Designed and developed GoodMove — a transport logistics platform for companies and workplaces",
-  "Developed ABC Academy LMS — a digital platform for IT skills learning and staff training",
-  "Delivered more than 100 projects for clients in more than 10 countries through Fiverr"
+  "IT Governance, Compliance & Platform Lead at Audazes, Lda",
+  "GoodMove and ABC Academy are prototypes in development",
+  "Freelance software and web development since April 2021",
+  "Approximately 100 client projects; the count is an estimate"
 ],
   availability: "Open to remote opportunities and relocation within the EU market",
 }
