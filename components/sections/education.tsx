@@ -9,23 +9,23 @@ import type { EducationItem } from "@/lib/portfolio-types"
 const certifications = [
   {
     name: "AWS Cloud Practitioner Training",
-    issuer: "AWS Skill Builder, Cape Town",
+    issuer: "Amazon AWS Skills Centre",
     date: "2026",
-    credentialUrl: "https://explore.skillbuilder.aws/learn/course/134/cloud-practitioner-essentials",
+    credentialUrl: "",
     icon: "aws",
   },
   {
     name: "AWS AI Practitioner Training",
     issuer: "AWS Skill Builder, Cape Town",
     date: "2026",
-    credentialUrl: "https://explore.skillbuilder.aws/learn",
+    credentialUrl: "",
     icon: "aws",
   },
   {
     name: "DevOps Foundations",
     issuer: "LinkedIn Learning",
-    date: "2025",
-    credentialUrl: "https://www.linkedin.com/learning/",
+    date: "2024",
+    credentialUrl: "",
     icon: "linkedin",
   },
   {
@@ -39,7 +39,7 @@ const certifications = [
     name: "Certified Chaplain (Firefighting & First Aid)",
     issuer: "IEPAMEC Brazil",
     date: "2019",
-    credentialUrl: "#",
+    credentialUrl: "",
     icon: "certificate",
   },
 ]
@@ -66,7 +66,7 @@ function EducationCard({ item }: { item: EducationItem }) {
         className="group h-full [perspective:1200px]"
         whileHover={{ y: -4 }}
       >
-        <div className="relative h-full min-h-[340px] rounded-xl [transform-style:preserve-3d] transition-transform duration-700 group-hover:[transform:rotateY(180deg)]">
+        <div className="relative h-full min-h-[220px] rounded-xl [transform-style:preserve-3d] transition-transform duration-700 group-hover:[transform:rotateY(180deg)]">
           <div className="glass absolute inset-0 rounded-xl border border-border/30 p-6 [backface-visibility:hidden]">
             <div className="flex items-start justify-between gap-4 mb-4">
               <div className="space-y-2">
@@ -87,14 +87,16 @@ function EducationCard({ item }: { item: EducationItem }) {
               <span>{item.university}</span>
             </div>
 
-            <ul className="space-y-2 text-sm text-muted-foreground">
-              {item.highlights.map((point) => (
-                <li key={point} className="flex gap-2 items-start">
-                  <span className="text-primary mt-1">-</span>
-                  <span>{point}</span>
-                </li>
-              ))}
-            </ul>
+            {item.highlights.length > 0 && (
+              <ul className="space-y-2 text-sm text-muted-foreground">
+                {item.highlights.map((point) => (
+                  <li key={point} className="flex gap-2 items-start">
+                    <span className="text-primary mt-1">-</span>
+                    <span>{point}</span>
+                  </li>
+                ))}
+              </ul>
+            )}
           </div>
 
         </div>
@@ -106,12 +108,9 @@ function EducationCard({ item }: { item: EducationItem }) {
 function CertificationCard({ cert, index }: { cert: typeof certifications[0]; index: number }) {
   return (
     <StaggerItem>
-      <motion.a
-        href={cert.credentialUrl}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="glass p-4 rounded-xl border border-border/30 hover:border-primary/30 transition-all flex items-center gap-4 group"
-        whileHover={{ scale: 1.02, x: 4 }}
+      <motion.div
+        className="glass p-4 rounded-xl border border-border/30 transition-all flex items-center gap-4 group"
+        whileHover={{ scale: 1.01 }}
       >
         <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center shrink-0">
           <Award className="w-6 h-6 text-primary" />
@@ -124,9 +123,9 @@ function CertificationCard({ cert, index }: { cert: typeof certifications[0]; in
         </div>
         <div className="flex items-center gap-2 text-sm text-muted-foreground shrink-0">
           <span>{cert.date}</span>
-          <ExternalLink className="w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity" />
+          {cert.credentialUrl && <ExternalLink className="w-4 h-4 opacity-0 group-hover:opacity-100 transition-opacity" />}
         </div>
-      </motion.a>
+      </motion.div>
     </StaggerItem>
   )
 }
@@ -185,7 +184,7 @@ export function Education({ education }: { education: EducationItem[] }) {
           <AnimatedSection>
             <h3 className="text-2xl font-semibold mb-8 flex items-center gap-3">
               <Award className="w-6 h-6 text-primary" />
-              Certifications
+              Training & Certifications
             </h3>
           </AnimatedSection>
           
