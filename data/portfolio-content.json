@@ -15,7 +15,7 @@
     },
     {
       "title": "GoodMove Transport Platform",
-      "description": "Comprehensive transport logistics solution serving companies, churches, and event organizers across South Africa.",
+      "description": "Transport coordination platform prototype exploring scheduling, trip workflows, route tracking, and operational status for organisations, drivers, supervisors, and passengers.",
       "image": "/projects/goodmove-screenshot.jpg",
       "tags": ["Next.js", "TypeScript", "PostgreSQL", "Google Maps API", "Stripe"],
       "link": "https://goodmove.co.za",

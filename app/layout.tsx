@@ -12,14 +12,14 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    title: 'Jetro Da Costa | Staff Software Engineer',
-    description: 'Engineering solutions at scale. Staff Software Engineer specializing in distributed systems and platform architecture.',
+    title: 'Jetro Da Costa | Software Engineer — Platform & Systems',
+    description: 'Software Engineer building operational platforms and business workflows with application architecture, data, security, and maintainable systems.',
     siteName: 'Jetro Da Costa',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Jetro Da Costa | Staff Software Engineer',
-    description: 'Engineering solutions at scale. Staff Software Engineer specializing in distributed systems and platform architecture.',
+    title: 'Jetro Da Costa | Software Engineer — Platform & Systems',
+    description: 'Software Engineer building operational platforms and business workflows with application architecture, data, security, and maintainable systems.',
     creator: '@jetrodacosta',
   },
   icons: {

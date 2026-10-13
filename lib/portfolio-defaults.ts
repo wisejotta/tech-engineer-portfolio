@@ -15,7 +15,7 @@ export const defaultPortfolioContent: PortfolioContent = {
     {
       title: "GoodMove — Transport Operations",
       description:
-        "Transport coordination platform connecting organisations, drivers, supervisors, and passengers through scheduling, trip workflows, route tracking, and operational status.",
+        "Transport coordination platform prototype exploring scheduling, trip workflows, route tracking, and operational status for organisations, drivers, supervisors, and passengers.",
       image: "/projects/goodmove-live.png",
       tags: ["Next.js", "TypeScript", "PostgreSQL", "Google Maps API", "Stripe"],
       link: "https://goodmove.co.za",
@@ -25,7 +25,7 @@ export const defaultPortfolioContent: PortfolioContent = {
     {
       title: "ABC Academy — IT Learning Platform",
       description:
-        "Learning platform for IT education with structured modules, progress tracking, achievements, and interactive learning workflows.",
+        "IT learning platform prototype exploring structured modules, progress tracking, achievements, and interactive learning workflows.",
       image: "/projects/abc-live.png",
       tags: ["React", "TypeScript", "Gamification", "LMS", "PostgreSQL"],
       link: "https://abc-academy.co.za",
@@ -135,7 +135,7 @@ export const defaultPortfolioContent: PortfolioContent = {
   ],
   experiences: [
     {
-      role: "Lead System Designer",
+      role: "IT Governance, Compliance & Platform Lead (Contract)",
       company: "Audazes Safe Portal",
       location: "Remote",
       period: "Jan 2026 - Present",
@@ -182,10 +182,10 @@ export const defaultPortfolioContent: PortfolioContent = {
       link: null,
     },
     {
-      role: "HubSpot Developer",
+      role: "Full Stack Developer (Contract)",
       company: "HeyBassh",
       location: "Remote (Contract)",
-      period: "Oct 2024 - Dec 2024",
+      period: "Nov 2024 - Dec 2024",
       description:
         "Customized websites and landing pages using HubSpot CMS.",
       achievements: [
@@ -228,8 +228,8 @@ export const defaultPortfolioContent: PortfolioContent = {
   ],
   education: [
     {
-      degree: "Advanced Diploma in ICT",
-      major: "Applications Development (NQF 7)",
+      degree: "Advanced Diploma in ICT: Applications Development (NQF 7)",
+      major: "Applications Development",
       university: "Cape Peninsula University of Technology (CPUT)",
       period: "2024 - 2025",
       highlights: [
@@ -253,7 +253,7 @@ export const defaultPortfolioContent: PortfolioContent = {
       degree: "Higher Certificate",
       major: "Business Management Practice (NQF 5)",
       university: "Boston City Campus & Business College, Cape Town",
-      period: "2016 - 2017",
+      period: "2016 - 2018",
       highlights: [
         "Foundation in business operations and management principles",
         "Project management and organizational skills",
