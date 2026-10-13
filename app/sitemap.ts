@@ -1,13 +1,12 @@
-import type { MetadataRoute } from 'next'
+import type { MetadataRoute } from "next"
 
-const siteUrl = 'https://tech-jetro-da-costa-portfolio.vercel.app'
+const productionUrl = "https://tech-jetro-da-costa-portfolio.vercel.app"
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [
-    {
-      url: siteUrl,
-      changeFrequency: 'monthly',
-      priority: 1,
-    },
-  ]
+  return ["", "/work/audazes", "/work/goodmove", "/work/abc", "/work/infinite-care"].map((path) => ({
+    url: `${productionUrl}${path}`,
+    lastModified: new Date(),
+    changeFrequency: path === "" ? "weekly" : "monthly",
+    priority: path === "" ? 1 : 0.8,
+  }))
 }

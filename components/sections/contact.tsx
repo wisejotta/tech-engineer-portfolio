@@ -152,7 +152,7 @@ export function Contact({ contactLinks }: { contactLinks: ContactLink[] }) {
               className="group relative overflow-hidden bg-primary text-primary-foreground hover:bg-primary/90 glow px-8"
               asChild
             >
-              <a href="mailto:jetro@dacosta.dev">
+              <a href="mailto:enilson.mvc@gmail.com">
                 <Mail className="w-5 h-5 mr-2" />
                 <span className="relative z-10">Start a Conversation</span>
               </a>

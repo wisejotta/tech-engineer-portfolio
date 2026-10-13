@@ -2,6 +2,7 @@
 
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion"
 import { ArrowUpRight, Github } from "lucide-react"
+import Link from "next/link"
 import { AnimatedSection, StaggerContainer, StaggerItem } from "@/components/ui/animated-section"
 import type { Project } from "@/lib/portfolio-types"
 
@@ -74,17 +75,27 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
             initial={{ opacity: 0 }}
             whileHover={{ opacity: 1 }}
           >
-            <motion.a
-              href={project.link}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="p-3 rounded-full bg-primary text-primary-foreground"
-              whileHover={{ scale: 1.1 }}
-              whileTap={{ scale: 0.95 }}
-              aria-label="View live project"
-            >
-              <ArrowUpRight className="w-5 h-5" />
-            </motion.a>
+            {project.title.includes("Audazes") ? (
+              <Link
+                href="/work/audazes"
+                className="p-3 rounded-full bg-primary text-primary-foreground"
+                aria-label="Explore Audazes case study"
+              >
+                <ArrowUpRight className="w-5 h-5" />
+              </Link>
+            ) : (
+              <motion.a
+                href={project.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="p-3 rounded-full bg-primary text-primary-foreground"
+                whileHover={{ scale: 1.1 }}
+                whileTap={{ scale: 0.95 }}
+                aria-label="View live project"
+              >
+                <ArrowUpRight className="w-5 h-5" />
+              </motion.a>
+            )}
             {project.github && (
               <motion.a
                 href={project.github}
@@ -139,16 +150,19 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
 
 export function Projects({ projects }: { projects: Project[] }) {
   return (
-    <section id="projects" className="py-32 px-6">
+    <section id="work" className="py-32 px-6">
       <div className="max-w-6xl mx-auto">
         <AnimatedSection>
           <div className="flex items-center gap-4 mb-4">
             <span className="text-primary font-mono text-sm">01</span>
             <div className="h-px flex-1 bg-border/50" />
           </div>
-          <h2 className="text-4xl md:text-5xl font-bold mb-4">Featured Work</h2>
-          <p className="text-muted-foreground text-lg max-w-2xl mb-16">
+          <h2 className="text-4xl md:text-5xl font-bold mb-4">Selected Work</h2>
+          <p className="text-muted-foreground text-lg max-w-2xl mb-4">
             Selected systems that demonstrate how I approach architecture, data, security, workflows, and production delivery. Explore the work, then inspect the evidence.
+          </p>
+          <p className="text-muted-foreground/70 text-sm max-w-2xl mb-16">
+            Images shown on these project cards are representative previews for context and may not reflect the current live interfaces.
           </p>
         </AnimatedSection>
         
