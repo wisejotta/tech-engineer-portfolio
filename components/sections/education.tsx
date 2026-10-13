@@ -16,7 +16,7 @@ const certifications = [
   },
   {
     name: "AWS AI Practitioner Training",
-    issuer: "AWS Skill Builder, Cape Town",
+    issuer: "Amazon AWS Skills Centre",
     date: "2026",
     credentialUrl: "",
     icon: "aws",
@@ -31,8 +31,8 @@ const certifications = [
   {
     name: "Agile Software Development",
     issuer: "LinkedIn Learning",
-    date: "2025",
-    credentialUrl: "https://www.linkedin.com/learning/",
+    date: "2024",
+    credentialUrl: "",
     icon: "linkedin",
   },
   {
