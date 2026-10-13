@@ -1,61 +1,89 @@
 {
   "projects": [
     {
-      "title": "Audazes Security Platform",
-      "description": "End-to-end security operations and asset management platform for enterprise clients.",
+      "title": "Audazes Safe Portal",
+      "description": "Security operations platform work focused on governance requirements, operational workflows, documentation, access controls, and platform planning. Feature availability should be confirmed against the current implementation.",
       "image": "/projects/audazes-screenshot.jpg",
-      "tags": ["React", "Node.js", "PostgreSQL", "WebSockets", "AWS"],
+      "tags": [
+        "IT Governance",
+        "Information Security",
+        "Access Control",
+        "Workflow Design"
+      ],
       "link": "https://audazes.vip",
       "github": null,
       "featured": true,
       "sortOrder": 0,
       "isPublished": true,
-      "createdAt": "2026-04-10T19:47:22Z",
-      "updatedAt": "2026-04-10T19:47:22Z"
+      "createdAt": "2026-10-13T06:45:00Z",
+      "updatedAt": "2026-10-13T06:45:00Z"
     },
     {
-      "title": "GoodMove Transport Platform",
-      "description": "Transport coordination platform prototype exploring scheduling, trip workflows, route tracking, and operational status for organisations, drivers, supervisors, and passengers.",
-      "image": "/projects/goodmove-screenshot.jpg",
-      "tags": ["Next.js", "TypeScript", "PostgreSQL", "Google Maps API", "Stripe"],
+      "title": "GoodMove — Transport Operations",
+      "description": "Transport coordination prototype in development. The scope and functionality are exploratory and should not be interpreted as a production service.",
+      "image": "/projects/goodmove-live.png",
+      "tags": [
+        "Prototype",
+        "Transport Operations"
+      ],
       "link": "https://goodmove.co.za",
       "github": null,
       "featured": true,
       "sortOrder": 1,
       "isPublished": true,
-      "createdAt": "2026-04-10T19:47:22Z",
-      "updatedAt": "2026-04-10T19:47:22Z"
+      "createdAt": "2026-10-13T06:45:00Z",
+      "updatedAt": "2026-10-13T06:45:00Z"
     },
     {
       "title": "ABC Academy — IT Learning Platform",
-      "description": "Learning platform for IT education with structured modules, progress tracking, and interactive learning workflows.",
-      "image": "/projects/abc-academy-screenshot.jpg",
-      "tags": ["React", "TypeScript", "Gamification", "LMS", "PostgreSQL"],
+      "description": "IT learning platform prototype in development. Planned learning workflows are not represented as production functionality.",
+      "image": "/projects/abc-live.png",
+      "tags": [
+        "Prototype",
+        "IT Learning"
+      ],
       "link": "https://abc-academy.co.za",
       "github": null,
       "featured": true,
       "sortOrder": 2,
       "isPublished": true,
-      "createdAt": "2026-04-10T19:47:22Z",
-      "updatedAt": "2026-04-10T19:47:22Z"
+      "createdAt": "2026-10-13T06:45:00Z",
+      "updatedAt": "2026-10-13T06:45:00Z"
     },
     {
-      "title": "Client Web Development — 100+ Projects",
-      "description": "More than 100 projects delivered across WordPress, CMS implementations, landing pages, and custom web experiences for clients in more than 10 countries.",
+      "title": "Client Web Development — Approx. 100 Projects",
+      "description": "Approximately 100 client projects across WordPress, CMS implementations, landing pages, and custom web experiences. The count is an estimate.",
       "image": "/projects/fiverr-live.png",
-      "tags": ["WordPress", "PHP", "HTML", "CSS", "JavaScript"],
-"link": "https://www.fiverr.com/wisejotta",
+      "tags": [
+        "WordPress",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React"
+      ],
+      "link": "https://www.fiverr.com/wisejotta",
       "github": null,
-      "featured": true
+      "featured": true,
+      "sortOrder": 3,
+      "isPublished": true,
+      "createdAt": "2026-10-13T06:45:00Z",
+      "updatedAt": "2026-10-13T06:45:00Z"
     },
     {
       "title": "Wisejotta — Professional Profile",
       "description": "A central profile and resource hub connecting my professional work, technical CV, social presence, and selected online projects.",
       "image": "/projects/linktree-live.png",
-      "tags": ["Linktree", "Portfolio", "Professional Profile"],
+      "tags": [
+        "Portfolio",
+        "Professional Profile"
+      ],
       "link": "https://linktr.ee/wisejotta",
       "github": null,
-      "featured": false
+      "featured": false,
+      "sortOrder": 4,
+      "isPublished": true,
+      "createdAt": "2026-10-13T06:45:00Z",
+      "updatedAt": "2026-10-13T06:45:00Z"
     }
   ],
   "capabilities": [
@@ -64,7 +92,20 @@
       "title": "Frontend Systems",
       "description": "Building responsive, performant user interfaces with modern frameworks and state management patterns.",
       "color": "var(--primary)",
-      "technologies": [{ "name": "React", "level": 95 }, { "name": "Next.js", "level": 90 }, { "name": "TypeScript", "level": 92 }],
+      "technologies": [
+        {
+          "name": "React",
+          "level": 95
+        },
+        {
+          "name": "Next.js",
+          "level": 90
+        },
+        {
+          "name": "TypeScript",
+          "level": 92
+        }
+      ],
       "sortOrder": 0,
       "isPublished": true,
       "createdAt": "2026-04-10T19:47:22Z",
@@ -75,7 +116,20 @@
       "title": "Backend Logic",
       "description": "Architecting scalable APIs and services with robust error handling and performance optimization.",
       "color": "var(--accent)",
-      "technologies": [{ "name": "Node.js", "level": 92 }, { "name": "Express", "level": 88 }, { "name": "REST APIs", "level": 95 }],
+      "technologies": [
+        {
+          "name": "Node.js",
+          "level": 92
+        },
+        {
+          "name": "Express",
+          "level": 88
+        },
+        {
+          "name": "REST APIs",
+          "level": 95
+        }
+      ],
       "sortOrder": 1,
       "isPublished": true,
       "createdAt": "2026-04-10T19:47:22Z",
@@ -84,31 +138,253 @@
   ],
   "experiences": [
     {
-      "role": "Founder & Lead Developer",
-      "company": "Audazes Security",
-      "location": "South Africa / Remote",
-      "period": "2023 - Present",
-      "description": "Founded and built a comprehensive security operations and asset management platform.",
-      "achievements": ["Architected real-time security monitoring with WebSocket-based alerts", "Built GPS-integrated asset tracking serving multiple client sites"],
-      "technologies": ["React", "Node.js", "PostgreSQL", "WebSockets", "AWS"],
+      "role": "IT Governance, Compliance & Platform Lead",
+      "company": "Audazes, Lda",
+      "location": "Luanda",
+      "period": "Jan 2026 - Present",
+      "description": "Establishes IT governance practices and translates operational and compliance requirements into technology processes, documentation, access controls, and platform requirements.",
+      "achievements": [
+        "Develops documentation and control frameworks covering information security, data handling, acceptable technology use, and system access",
+        "Maps business workflows into digital processes for incident management, compliance monitoring, and operational reporting",
+        "Contributes to planning internal platforms for security operations, incident recording, compliance activities, and audit preparation"
+      ],
+      "technologies": [
+        "IT Governance",
+        "Information Security",
+        "Access Control",
+        "Workflow Design",
+        "Technical Documentation"
+      ],
       "link": "https://audazes.vip",
       "sortOrder": 0,
       "isPublished": true,
-      "createdAt": "2026-04-10T19:47:22Z",
-      "updatedAt": "2026-04-10T19:47:22Z"
+      "createdAt": "2026-10-13T06:45:00Z",
+      "updatedAt": "2026-10-13T06:45:00Z"
+    },
+    {
+      "role": "Freelance Software & Web Developer",
+      "company": "Freelance",
+      "location": "Remote, Cape Town",
+      "period": "Apr 2021 - Present",
+      "description": "Gathers client requirements, designs page flows and interfaces, develops responsive websites and web applications, and manages testing, revisions, and deployment.",
+      "achievements": [
+        "Develops responsive business websites and web applications using React, JavaScript, HTML, and CSS",
+        "Structures application data and database relationships according to project requirements",
+        "Diagnoses frontend issues and implements changes based on client feedback"
+      ],
+      "technologies": [
+        "WordPress",
+        "React",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ],
+      "link": null,
+      "sortOrder": 1,
+      "isPublished": true,
+      "createdAt": "2026-10-13T06:45:00Z",
+      "updatedAt": "2026-10-13T06:45:00Z"
+    },
+    {
+      "role": "Back Office Assistant",
+      "company": "Lead Capital Group",
+      "location": "Century City, Cape Town",
+      "period": "May 2025 - Dec 2025",
+      "description": "Managed digital documentation and case records within structured immigration workflows.",
+      "achievements": [
+        "Monitored document requirements, case timelines, and outstanding information",
+        "Used Freshdesk and ZohoDesk to log, track, and escalate requests",
+        "Supported first-line troubleshooting and multilingual client workflows"
+      ],
+      "technologies": [
+        "Freshdesk",
+        "ZohoDesk",
+        "CRM Systems",
+        "Document Management"
+      ],
+      "link": null,
+      "sortOrder": 2,
+      "isPublished": true,
+      "createdAt": "2026-10-13T06:45:00Z",
+      "updatedAt": "2026-10-13T06:45:00Z"
+    },
+    {
+      "role": "Sales Representative",
+      "company": "Lead Capital Group",
+      "location": "Century City, Cape Town",
+      "period": "Jan 2025 - Apr 2025",
+      "description": "Managed international client enquiries and maintained CRM records through sales and onboarding.",
+      "achievements": [
+        "Assessed client requirements and matched enquiries with relevant services",
+        "Conducted multilingual consultations and follow-ups",
+        "Maintained structured records of client interactions"
+      ],
+      "technologies": [
+        "CRM Systems",
+        "Client Communication"
+      ],
+      "link": null,
+      "sortOrder": 3,
+      "isPublished": true,
+      "createdAt": "2026-10-13T06:45:00Z",
+      "updatedAt": "2026-10-13T06:45:00Z"
+    },
+    {
+      "role": "Full-Stack Developer",
+      "company": "HeyBassh",
+      "location": "Cape Town",
+      "period": "Nov 2024 - Dec 2024",
+      "description": "Built and modified responsive web pages and reusable website components using JavaScript, HTML, CSS, and HubSpot CMS.",
+      "achievements": [
+        "Converted content and layout requirements into website implementations",
+        "Resolved frontend, responsiveness, and browser compatibility issues",
+        "Migrated website content from Blogspot to HubSpot and tested updates"
+      ],
+      "technologies": [
+        "HubSpot CMS",
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "link": null,
+      "sortOrder": 4,
+      "isPublished": true,
+      "createdAt": "2026-10-13T06:45:00Z",
+      "updatedAt": "2026-10-13T06:45:00Z"
+    },
+    {
+      "role": "Team Lead – Digital Content & Web Operations",
+      "company": "ICAA",
+      "location": "Remote, Cape Town",
+      "period": "Jan 2020 - Dec 2021",
+      "description": "Coordinated website content, publishing workflows, digital assets, and online user-experience improvements.",
+      "achievements": [
+        "Managed publishing workflows across websites, blogs, and digital communication channels",
+        "Reviewed content for accuracy and consistency before publication",
+        "Coordinated contributors and recurring digital operations"
+      ],
+      "technologies": [
+        "Web Operations",
+        "Digital Content",
+        "Website Management"
+      ],
+      "link": null,
+      "sortOrder": 5,
+      "isPublished": true,
+      "createdAt": "2026-10-13T06:45:00Z",
+      "updatedAt": "2026-10-13T06:45:00Z"
+    },
+    {
+      "role": "Admin & IT Support Assistant",
+      "company": "Audazes, Lda",
+      "location": "Luanda",
+      "period": "Feb 2019 - Dec 2019",
+      "description": "Supported day-to-day IT and administrative workflows, technical troubleshooting, documentation, and internal approvals.",
+      "achievements": [
+        "Assisted users with routine system and technology problems",
+        "Maintained electronic documentation and digital filing systems",
+        "Supported legal and operational documentation workflows"
+      ],
+      "technologies": [
+        "IT Support",
+        "Administration",
+        "Documentation"
+      ],
+      "link": null,
+      "sortOrder": 6,
+      "isPublished": true,
+      "createdAt": "2026-10-13T06:45:00Z",
+      "updatedAt": "2026-10-13T06:45:00Z"
+    },
+    {
+      "role": "Administrative Assistant",
+      "company": "Venues and Destinations Options",
+      "location": "Cape Town",
+      "period": "Jul 2018 - Dec 2018",
+      "description": "Supported administrative records, documentation, correspondence, and team coordination.",
+      "achievements": [
+        "Maintained client and operational information",
+        "Prepared and organised business documentation",
+        "Supported correspondence and internal coordination"
+      ],
+      "technologies": [
+        "Administration",
+        "Documentation",
+        "Information Management"
+      ],
+      "link": null,
+      "sortOrder": 7,
+      "isPublished": true,
+      "createdAt": "2026-10-13T06:45:00Z",
+      "updatedAt": "2026-10-13T06:45:00Z"
+    },
+    {
+      "role": "Administrative Assistant",
+      "company": "Audazes, Lda",
+      "location": "Luanda",
+      "period": "Jul 2015 - Jul 2017",
+      "description": "Supported administrative documentation, executive scheduling, and operational coordination.",
+      "achievements": [
+        "Maintained structured digital records and business documentation",
+        "Coordinated schedules, appointments, and follow-up activities",
+        "Managed document flows between stakeholders"
+      ],
+      "technologies": [
+        "Administration",
+        "Documentation",
+        "Operations"
+      ],
+      "link": null,
+      "sortOrder": 8,
+      "isPublished": true,
+      "createdAt": "2026-10-13T06:45:00Z",
+      "updatedAt": "2026-10-13T06:45:00Z"
     }
   ],
   "education": [
     {
-      "degree": "Diploma in Information Technology",
-      "major": "Software Engineering",
-      "university": "Cape Peninsula University of Technology",
-      "period": "2018 - 2020",
-      "highlights": ["Built full-stack coursework projects with relational databases and REST APIs", "Focused on software architecture, OOP, and systems analysis"],
+      "degree": "Advanced Diploma in ICT: Applications Development",
+      "major": "Applications Development (NQF 7)",
+      "university": "Cape Peninsula University of Technology (CPUT), Cape Town",
+      "period": "2024 - 2025",
+      "highlights": [],
       "sortOrder": 0,
       "isPublished": true,
-      "createdAt": "2026-04-10T19:47:22Z",
-      "updatedAt": "2026-04-10T19:47:22Z"
+      "createdAt": "2026-10-13T06:45:00Z",
+      "updatedAt": "2026-10-13T06:45:00Z"
+    },
+    {
+      "degree": "Diploma in IT: Software Development",
+      "major": "Software Development (NQF 6)",
+      "university": "Damelin College, Cape Town",
+      "period": "2020 - 2023",
+      "highlights": [],
+      "sortOrder": 1,
+      "isPublished": true,
+      "createdAt": "2026-10-13T06:45:00Z",
+      "updatedAt": "2026-10-13T06:45:00Z"
+    },
+    {
+      "degree": "Diploma in Software Development",
+      "major": "Software Development",
+      "university": "Varsity College, Cape Town",
+      "period": "2018 - 2019",
+      "highlights": [],
+      "sortOrder": 2,
+      "isPublished": true,
+      "createdAt": "2026-10-13T06:45:00Z",
+      "updatedAt": "2026-10-13T06:45:00Z"
+    },
+    {
+      "degree": "Higher Certificate in Business Management Practice",
+      "major": "Business Management Practice (NQF 5)",
+      "university": "Boston City Campus & Business College, Cape Town",
+      "period": "2016 - 2018",
+      "highlights": [],
+      "sortOrder": 3,
+      "isPublished": true,
+      "createdAt": "2026-10-13T06:45:00Z",
+      "updatedAt": "2026-10-13T06:45:00Z"
     }
   ],
   "contactLinks": [
@@ -119,18 +395,28 @@
       "copyable": true,
       "sortOrder": 0,
       "isPublished": true,
-      "createdAt": "2026-04-10T19:47:22Z",
-      "updatedAt": "2026-04-10T19:47:22Z"
+      "createdAt": "2026-10-13T06:45:00Z",
+      "updatedAt": "2026-10-13T06:45:00Z"
     },
     {
-      "label": "GitHub",
-      "value": "@jetrodacosta",
-      "href": "https://github.com/jetrodacosta",
+      "label": "LinkedIn",
+      "value": "jetro-da-costa-70281853",
+      "href": "https://linkedin.com/in/jetro-da-costa-70281853",
       "copyable": false,
       "sortOrder": 1,
       "isPublished": true,
-      "createdAt": "2026-04-10T19:47:22Z",
-      "updatedAt": "2026-04-10T19:47:22Z"
+      "createdAt": "2026-10-13T06:45:00Z",
+      "updatedAt": "2026-10-13T06:45:00Z"
+    },
+    {
+      "label": "GitHub",
+      "value": "@wisejotta",
+      "href": "https://github.com/wisejotta",
+      "copyable": false,
+      "sortOrder": 2,
+      "isPublished": true,
+      "createdAt": "2026-10-13T06:45:00Z",
+      "updatedAt": "2026-10-13T06:45:00Z"
     }
   ]
 }
